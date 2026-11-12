@@ -1,6 +1,7 @@
 """
 pages/dashboard.py
-Dashboard — KPI metrics, cumulative performance, drawdown chart, stats table.
+Dashboard — KPI metrics and performance charts, all pulled live from data.
+No hardcoded numbers — everything reads from data/data.xlsx automatically.
 """
 
 import streamlit as st
@@ -11,6 +12,26 @@ from utils.helpers import (
 )
 
 
+def _fmt_pct(val, multiply=True):
+    try:
+        v = float(val) * (100 if multiply else 1)
+        return f"{v:.1f}%"
+    except Exception:
+        return "—"
+
+
+def _fmt_pp(a, b, multiply=True):
+    """Format percentage point difference between two values."""
+    try:
+        va = float(a) * (100 if multiply else 1)
+        vb = float(b) * (100 if multiply else 1)
+        diff = va - vb
+        sign = "+" if diff >= 0 else ""
+        return f"{sign}{diff:.0f}pp"
+    except Exception:
+        return "—"
+
+
 def render():
     stats_df, idx_df, dd_df, factor, prices = load_excel_data()
 
@@ -18,24 +39,56 @@ def render():
         st.error("Could not load data. Ensure data/data.xlsx exists.")
         return
 
+    # ── Pull stats dynamically ────────────────────────────────────────────
+    def get_stat(label, col):
+        row = stats_df[stats_df["Portfolio / Benchmark"].str.contains(label, na=False)]
+        if row.empty:
+            return None
+        try:
+            return float(row.iloc[0][col])
+        except Exception:
+            return None
+
+    wl_ret    = get_stat("Watchlist", "Total Return")
+    wl_cagr   = get_stat("Watchlist", "CAGR")
+    wl_vol    = get_stat("Watchlist", "Volatility")
+    wl_mdd    = get_stat("Watchlist", "Max Drawdown")
+    wl_sharpe = get_stat("Watchlist", "Sharpe (4% rf)")
+    xbi_ret   = get_stat("XBI", "Total Return")
+    xbi_cagr  = get_stat("XBI", "CAGR")
+    xbi_mdd   = get_stat("XBI", "Max Drawdown")
+    spy_sharpe= get_stat("SPY", "Sharpe (4% rf)")
+    ibb_ret   = get_stat("IBB", "Total Return")
+    spy_ret   = get_stat("SPY", "Total Return")
+
+    # Format for display
+    wl_ret_str    = _fmt_pct(wl_ret)
+    xbi_ret_str   = _fmt_pct(xbi_ret)
+    ibb_ret_str   = _fmt_pct(ibb_ret)
+    spy_ret_str   = _fmt_pct(spy_ret)
+    ret_vs_xbi    = _fmt_pp(wl_ret, xbi_ret)
+    cagr_vs_xbi   = _fmt_pp(wl_cagr, xbi_cagr)
+    mdd_vs_xbi    = _fmt_pp(wl_mdd, xbi_mdd)
+    sharpe_vs_spy = f"vs SPY {_fmt_pct(spy_sharpe, multiply=False)}" if spy_sharpe else "—"
+
     st.title("Biotech Watchlist Index")
     st.markdown(
-        "<p style='color:#8b949e;margin-top:-12px'>Equal-weight 9-stock watchlist · Backtested June 2024 – June 2026</p>",
+        "<p style='color:#8b949e;margin-top:-12px'>Equal-weight 9-stock watchlist · Backtested June 2024 – present</p>",
         unsafe_allow_html=True
     )
 
     st.markdown(
-        "<div class='perf-callout'>📈 Watchlist returned +128.7% over the period vs. XBI +44.9% · IBB +26.1% · SPY +41.1%</div>",
+        f"<div class='perf-callout'>📈 Watchlist returned {wl_ret_str} vs. XBI {xbi_ret_str} · IBB {ibb_ret_str} · SPY {spy_ret_str}</div>",
         unsafe_allow_html=True
     )
     st.markdown("<br>", unsafe_allow_html=True)
 
     # ── KPI metrics ───────────────────────────────────────────────────────
     col1, col2, col3, col4 = st.columns(4)
-    col1.metric("Total Return",   "128.7%", "+84pp vs XBI")
-    col2.metric("CAGR",           "51.2%",  "+31pp vs XBI")
-    col3.metric("Sharpe Ratio",   "1.01",   "vs SPY 1.21")
-    col4.metric("Max Drawdown",   "-33.7%", "vs XBI -21.8%")
+    col1.metric("Total Return",   wl_ret_str,              f"{ret_vs_xbi} vs XBI")
+    col2.metric("CAGR",           _fmt_pct(wl_cagr),       f"{cagr_vs_xbi} vs XBI")
+    col3.metric("Sharpe Ratio",   f"{wl_sharpe:.2f}" if wl_sharpe else "—", sharpe_vs_spy)
+    col4.metric("Max Drawdown",   _fmt_pct(wl_mdd),        f"{mdd_vs_xbi} vs XBI")
 
     st.markdown("---")
 
@@ -57,6 +110,8 @@ def render():
 
     fig = go.Figure()
     for col, color in colors.items():
+        if col not in idx_df.columns:
+            continue
         fig.add_trace(go.Scatter(
             x=idx_df["Month"],
             y=idx_df[col],
@@ -87,6 +142,8 @@ def render():
 
     fig2 = go.Figure()
     for col, color in dd_colors.items():
+        if col not in dd_df.columns:
+            continue
         fig2.add_trace(go.Scatter(
             x=dd_df["Month"],
             y=dd_df[col] * 100,

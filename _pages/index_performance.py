@@ -1,7 +1,6 @@
 """
 pages/index_performance.py
-Index Performance — full comparison of watchlist vs XBI, IBB, SPY.
-Reads from data.xlsx backtest sheet (already loaded) or data/index_prices.csv as fallback.
+Full benchmark comparison — all numbers read live from data/data.xlsx.
 """
 
 import streamlit as st
@@ -9,9 +8,8 @@ import pandas as pd
 import plotly.graph_objects as go
 from utils.helpers import (
     load_excel_data, chart_layout,
-    TEXT_DIM, TEXT_MAIN, BORDER_CLR, PANEL_BG, BASE_BG, CHART_COLORS
+    TEXT_DIM, TEXT_MAIN, BORDER_CLR, PANEL_BG, BASE_BG
 )
-
 
 INDEX_COLORS = {
     "Watchlist Index": "#58a6ff",
@@ -37,64 +35,56 @@ DD_FILL = {
     "IBB DD":       "rgba(210,168,255,0.08)",
     "SPY DD":       "rgba(126,231,135,0.08)",
 }
-DD_LABELS = {
-    "Watchlist DD": "Watchlist",
-    "XBI DD":       "XBI",
-    "IBB DD":       "IBB",
-    "SPY DD":       "SPY",
-}
+DD_LABELS = {"Watchlist DD": "Watchlist", "XBI DD": "XBI", "IBB DD": "IBB", "SPY DD": "SPY"}
 
 
-def _fmt_pct(val, multiply=True):
+def _get(stats_df, label, col, multiply=100):
+    row = stats_df[stats_df["Portfolio / Benchmark"].str.contains(label, na=False)]
+    if row.empty:
+        return None
     try:
-        v = float(val)
-        if multiply:
-            v *= 100
-        return f"{v:+.1f}%" if v != 0 else f"{v:.1f}%"
+        return float(row.iloc[0][col]) * multiply
     except Exception:
-        return "—"
+        return None
 
 
 def render():
     st.title("Index Performance")
     st.markdown(
-        "<p style='color:#8b949e;margin-top:-12px'>Equal-weight watchlist vs XBI · IBB · SPY · June 2024 – June 2026</p>",
+        "<p style='color:#8b949e;margin-top:-12px'>Equal-weight watchlist vs XBI · IBB · SPY</p>",
         unsafe_allow_html=True
     )
 
     stats_df, idx_df, dd_df, _, _ = load_excel_data()
 
     if stats_df is None:
-        st.error("Could not load backtest data. Ensure data.xlsx is in the /data folder.")
+        st.error("Could not load backtest data. Ensure data/data.xlsx is in the /data folder.")
         return
 
-    # ── KPI metrics ────────────────────────────────────────────────────────
-    watchlist_stats = stats_df[stats_df["Portfolio / Benchmark"].str.contains("Watchlist", na=False)]
-    xbi_stats       = stats_df[stats_df["Portfolio / Benchmark"] == "XBI"]
+    # ── Pull all stats dynamically ────────────────────────────────────────
+    wl_ret    = _get(stats_df, "Watchlist", "Total Return")
+    wl_cagr   = _get(stats_df, "Watchlist", "CAGR")
+    wl_vol    = _get(stats_df, "Watchlist", "Volatility")
+    wl_mdd    = _get(stats_df, "Watchlist", "Max Drawdown")
+    wl_sharpe = _get(stats_df, "Watchlist", "Sharpe (4% rf)", multiply=1)
+    xbi_ret   = _get(stats_df, "XBI", "Total Return")
+    xbi_cagr  = _get(stats_df, "XBI", "CAGR")
 
-    if not watchlist_stats.empty:
-        ws = watchlist_stats.iloc[0]
-        wl_ret  = float(ws.get("Total Return", 0)) * 100
-        wl_cagr = float(ws.get("CAGR", 0)) * 100
-        wl_vol  = float(ws.get("Volatility", 0)) * 100
-        wl_mdd  = float(ws.get("Max Drawdown", 0)) * 100
-        wl_sharpe = float(ws.get("Sharpe (4% rf)", 0))
-    else:
-        wl_ret = wl_cagr = wl_vol = wl_mdd = wl_sharpe = 0
+    def fmt(v, suffix="%", decimals=1):
+        return f"{v:.{decimals}f}{suffix}" if v is not None else "—"
 
-    if not xbi_stats.empty:
-        xs = xbi_stats.iloc[0]
-        xbi_ret  = float(xs.get("Total Return", 0)) * 100
-        xbi_cagr = float(xs.get("CAGR", 0)) * 100
-    else:
-        xbi_ret = xbi_cagr = 0
+    def pp(a, b):
+        if a is None or b is None:
+            return "—"
+        d = a - b
+        return f"{'+' if d>=0 else ''}{d:.0f}pp vs XBI"
 
     col1, col2, col3, col4, col5 = st.columns(5)
-    col1.metric("Total Return",   f"{wl_ret:.1f}%",   f"{wl_ret - xbi_ret:+.1f}pp vs XBI")
-    col2.metric("CAGR",           f"{wl_cagr:.1f}%",  f"{wl_cagr - xbi_cagr:+.1f}pp vs XBI")
-    col3.metric("Volatility",     f"{wl_vol:.1f}%")
-    col4.metric("Max Drawdown",   f"{wl_mdd:.1f}%")
-    col5.metric("Sharpe (4% rf)", f"{wl_sharpe:.2f}")
+    col1.metric("Total Return",   fmt(wl_ret),    pp(wl_ret, xbi_ret))
+    col2.metric("CAGR",           fmt(wl_cagr),   pp(wl_cagr, xbi_cagr))
+    col3.metric("Volatility",     fmt(wl_vol))
+    col4.metric("Max Drawdown",   fmt(wl_mdd))
+    col5.metric("Sharpe (4% rf)", fmt(wl_sharpe, suffix="", decimals=2))
 
     st.markdown("---")
 
@@ -105,18 +95,18 @@ def render():
     for col, color in INDEX_COLORS.items():
         if col not in idx_df.columns:
             continue
-        is_watchlist = col == "Watchlist Index"
+        is_wl = col == "Watchlist Index"
         fig1.add_trace(go.Scatter(
             x=idx_df["Month"],
             y=idx_df[col],
             name=INDEX_LABELS[col],
-            line=dict(color=color, width=3 if is_watchlist else 1.5,
-                      dash="solid" if is_watchlist else "dot"),
+            line=dict(color=color, width=3 if is_wl else 1.5,
+                      dash="solid" if is_wl else "dot"),
             hovertemplate=f"<b>{INDEX_LABELS[col]}</b><br>%{{x|%b %Y}}<br>Index: %{{y:.1f}}<extra></extra>"
         ))
 
     layout1 = chart_layout(height=400)
-    layout1["yaxis"]["title"] = "Index Value (100 = Jun 2024)"
+    layout1["yaxis"]["title"] = "Index Value (100 = start)"
     fig1.update_layout(**layout1)
     st.plotly_chart(fig1, use_container_width=True)
 
@@ -150,11 +140,11 @@ def render():
 
     display = stats_df.copy()
     try:
-        display["Total Return"] = (display["Total Return"].astype(float) * 100).map("{:.1f}%".format)
-        display["CAGR"]         = (display["CAGR"].astype(float) * 100).map("{:.1f}%".format)
-        display["Volatility"]   = (display["Volatility"].astype(float) * 100).map("{:.1f}%".format)
+        display["Total Return"]   = (display["Total Return"].astype(float) * 100).map("{:.1f}%".format)
+        display["CAGR"]           = (display["CAGR"].astype(float) * 100).map("{:.1f}%".format)
+        display["Volatility"]     = (display["Volatility"].astype(float) * 100).map("{:.1f}%".format)
         display["Sharpe (4% rf)"] = display["Sharpe (4% rf)"].astype(float).map("{:.2f}".format)
-        display["Max Drawdown"] = (display["Max Drawdown"].astype(float) * 100).map("{:.1f}%".format)
+        display["Max Drawdown"]   = (display["Max Drawdown"].astype(float) * 100).map("{:.1f}%".format)
     except Exception as e:
         st.warning(f"Could not format stats table: {e}")
 
@@ -195,4 +185,4 @@ def render():
         st.plotly_chart(fig3, use_container_width=True)
 
     st.markdown("---")
-    st.caption("Backtest period: June 2024 – June 2026 · Equal-weight · Monthly rebalanced · 4% risk-free rate · Not investment advice")
+    st.caption("Equal-weight · Monthly rebalanced · 4% risk-free rate · Not investment advice")
