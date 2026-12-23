@@ -53,15 +53,15 @@ with st.sidebar:
     st.markdown("XBI · IBB · SPY")
 
 # ── Page routing ──────────────────────────────────────────────────────────────
-if page == "📊 Dashboard":
+if page == "Dashboard":
     from _pages import dashboard
     dashboard.render()
 
-elif page == "📈 Index Performance":
+elif page == "Index Performance":
     from _pages import index_performance
     index_performance.render()
 
-elif page == "🏢 Holdings":
+elif page == "Holdings":
     from _pages import holdings
     holdings.render()
 
@@ -69,11 +69,11 @@ elif page == "📅 Catalyst Calendar":
     from _pages import catalyst_calendar
     catalyst_calendar.render()
 
-elif page == "🔬 Company Deep Dive":
+elif page == "Company Deep Dive":
     from _pages import company_thesis
     company_thesis.render()
 
-elif page == "🧪 Pipeline":
+elif page == "Pipeline":
     from _pages import pipeline
     pipeline.render()
 
