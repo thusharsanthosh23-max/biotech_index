@@ -46,7 +46,7 @@ with st.sidebar:
 
     st.markdown("---")
     st.markdown("<div class='section-label'>Backtest Period</div>", unsafe_allow_html=True)
-    st.markdown("Jun 2024 – Jun 2026")
+    st.markdown("Jun 2024 – Dec 2026")
     st.markdown("<div class='section-label' style='margin-top:12px'>Universe</div>", unsafe_allow_html=True)
     st.markdown("9 stocks · Equal weight · Monthly rebalanced")
     st.markdown("<div class='section-label' style='margin-top:12px'>Benchmarks</div>", unsafe_allow_html=True)
