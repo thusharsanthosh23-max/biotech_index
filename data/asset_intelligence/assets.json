@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-23",
+  "scope": "Pilot research coverage only; partial asset valuations, not whole-company valuations.",
+  "assets": [
+    {
+      "asset_id": "IONS_OLEZARSEN",
+      "ticker": "IONS",
+      "generic_name": "olezarsen",
+      "brand_name": "TRYNGOLZA",
+      "target": "APOC3",
+      "modality": "Antisense oligonucleotide",
+      "mechanism": "Suppresses apoC-III expression.",
+      "source_ids": [
+        "fda_olezarsen_2026"
+      ],
+      "selection_rationale": "Commercial launch across a rare indication and a broader cardiometabolic indication; suitable for patient-based sales forecasting and launch execution analysis.",
+      "rights": {
+        "model": "direct_product_sales",
+        "geography": "US",
+        "notes": "Ionis reports net product sales; confirm ex-US rights and obligations before expanding.",
+        "source_ids": [
+          "ions_q3_2026"
+        ]
+      },
+      "programs": [
+        {
+          "program_id": "IONS_OLEZARSEN_US_FCS",
+          "geography": "US",
+          "indication": "Familial chylomicronemia syndrome",
+          "population": "Adults with FCS",
+          "status": "approved",
+          "initial_approval_year": 2024,
+          "model": "dcf",
+          "source_ids": [
+            "fda_olezarsen_2026"
+          ],
+          "competitors": [
+            {
+              "name": "plozasiran (REDEMPLO)",
+              "company": "Arrowhead",
+              "role": "direct approved APOC3 competitor",
+              "source_ids": [
+                "fda_plozasiran_2025"
+              ]
+            }
+          ],
+          "baseline_research": "Low-fat diet; investigate access, diagnosis and persistence in the next phase."
+        },
+        {
+          "program_id": "IONS_OLEZARSEN_US_SHTG",
+          "geography": "US",
+          "indication": "Severe hypertriglyceridemia",
+          "population": "Adults with TG >=500 mg/dL; exclude FCS from incremental addressable market to prevent overlap",
+          "status": "approved",
+          "approval_year": 2026,
+          "model": "dcf",
+          "source_ids": [
+            "fda_olezarsen_2026"
+          ],
+          "competitors": [
+            {
+              "name": "plozasiran",
+              "company": "Arrowhead",
+              "role": "potential direct competitor; supplemental application accepted, target decision 2027-05-02",
+              "source_ids": [
+                "arwr_shtg_2026"
+              ]
+            }
+          ],
+          "baseline_research": "Diet and conventional triglyceride-lowering agents; determine current treatment pathway and real-world access."
+        }
+      ],
+      "research_flags": [
+        {
+          "note": "Q3 2026 guidance reduction and slower sHTG ramp justify explicit adoption sensitivity; do not infer indication-level sales from aggregate reported revenue.",
+          "source_ids": [
+            "ions_q3_2026"
+          ]
+        }
+      ],
+      "out_of_scope": [
+        "donidalorsen",
+        "eplontersen",
+        "other Ionis pipeline and royalties",
+        "ex-US until rights/data verified"
+      ]
+    },
+    {
+      "asset_id": "NRIX_BEXOBRUTIDEG",
+      "ticker": "NRIX",
+      "generic_name": "bexobrutideg",
+      "development_code": "NX-5948",
+      "target": "BTK",
+      "modality": "Small-molecule targeted protein degrader",
+      "mechanism": "Degrades BTK protein; clinical superiority over inhibitors or other degraders is not established.",
+      "source_ids": [
+        "nrix_ash_2026"
+      ],
+      "selection_rationale": "Pivotal hematology program with clinical risk, a directly relevant active comparator and real co-development economics.",
+      "rights": {
+        "model": "profit_share_royalty",
+        "partner": "Roche",
+        "upfront_usd": 700000000,
+        "total_potential_payments_including_upfront_usd": 2300000000,
+        "nurix_us_profit_loss_share": 0.5,
+        "nurix_global_development_cost_share": 0.4,
+        "ex_us_royalty_description": "Tiered low-to-high teens; exact tiers not disclosed in reviewed source.",
+        "notes": "Upfront closed in 2026; reconcile cash and future milestones, do not count twice. Model global product value separately from Nurix-captured economics.",
+        "source_ids": [
+          "nrix_roche_close",
+          "nrix_roche_terms"
+        ]
+      },
+      "programs": [
+        {
+          "program_id": "NRIX_BEXOBRUTIDEG_US_CLL_POST_CBTKI",
+          "geography": "US",
+          "indication": "Relapsed/refractory CLL/SLL",
+          "population": "Prior covalent BTKi; no prior noncovalent BTKi or BTK degrader in pivotal trial",
+          "status": "phase_3",
+          "model": "rnpv",
+          "trial_ids": [
+            "NCT07516093"
+          ],
+          "trial_name": "DAYBreak CLL-306",
+          "source_ids": [
+            "nrix_ash_2026",
+            "nrix_phase3_nci"
+          ],
+          "competitors": [
+            {
+              "name": "pirtobrutinib (JAYPIRCA)",
+              "company": "Eli Lilly",
+              "role": "approved active trial comparator",
+              "source_ids": [
+                "fda_pirtobrutinib_2025",
+                "fda_pirtobrutinib_2026"
+              ]
+            },
+            {
+              "name": "tacabrutideg (BGB-16673)",
+              "company": "BeOne",
+              "role": "investigational BTK degrader; potential future direct competitor",
+              "source_ids": [
+                "beone_q3_2026"
+              ]
+            }
+          ],
+          "baseline_research": "Map treatment sequencing, prior BTKi exposure and evolving first-line standard."
+        },
+        {
+          "program_id": "NRIX_BEXOBRUTIDEG_US_CLL_TRIPLE_EXPOSED",
+          "geography": "US",
+          "indication": "Relapsed/refractory CLL",
+          "population": "Previously received covalent BTKi, noncovalent BTKi and BCL2 inhibitor; count separately from earlier-line model",
+          "status": "pivotal_phase_2",
+          "model": "rnpv",
+          "trial_ids": [
+            "NCT07221500"
+          ],
+          "trial_name": "DAYBreak CLL-201",
+          "source_ids": [
+            "nrix_ash_2026"
+          ],
+          "competitors": [
+            {
+              "name": "tacabrutideg (BGB-16673)",
+              "company": "BeOne",
+              "role": "investigational BTK degrader; potential competitor",
+              "source_ids": [
+                "beone_q3_2026"
+              ]
+            }
+          ],
+          "baseline_research": "Assess CAR-T and other salvage options using matched eligibility and treatment setting; avoid extrapolating cross-trial comparisons."
+        }
+      ],
+      "research_flags": [
+        {
+          "note": "Use distinct cohorts and mutually exclusive patient flows for separate CLL development paths; shared costs and milestones belong at asset/deal level.",
+          "source_ids": [
+            "nrix_ash_2026",
+            "nrix_roche_terms"
+          ]
+        },
+        {
+          "note": "MS and CSU expansion is outside initial model; do not treat planned studies as confirmed ongoing Phase 2 studies.",
+          "source_ids": [
+            "nrix_roche_close"
+          ]
+        }
+      ],
+      "out_of_scope": [
+        "MS",
+        "CSU",
+        "frontline CLL and combinations",
+        "other hematologic malignancies",
+        "other Nurix assets",
+        "ex-US sales until expanded model"
+      ]
+    }
+  ]
+}

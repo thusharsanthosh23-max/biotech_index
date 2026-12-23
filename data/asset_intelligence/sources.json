@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "fda_olezarsen_2026",
+      "publisher": "FDA",
+      "title": "TRYNGOLZA prescribing information (June 2026 revision)",
+      "published_date": "2026-06",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218614s004lbl.pdf",
+      "type": "regulator",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "ions_q3_2026",
+      "publisher": "SEC EDGAR / Ionis",
+      "title": "Ionis Q3 2026 results, 8-K exhibit 99.1",
+      "published_date": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126042598/ef20085128_ex99-1.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "fda_plozasiran_2025",
+      "publisher": "FDA",
+      "title": "REDEMPLO approval for FCS",
+      "published_date": "2025-11-18",
+      "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-reduce-triglycerides-adults-familial-chylomicronemia-syndrome",
+      "type": "regulator",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "arwr_shtg_2026",
+      "publisher": "Arrowhead",
+      "title": "Plozasiran sHTG supplemental application accepted",
+      "published_date": "2026-12-18",
+      "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-announces-us-fda-acceptance-plozasiran",
+      "type": "company_release",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "nrix_ash_2026",
+      "publisher": "SEC EDGAR / Nurix",
+      "title": "December 2026 ASH data and developmental programs, exhibit 99.1",
+      "published_date": "2026-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000061/ex991_nurixpressrelease202.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "nrix_phase3_nci",
+      "publisher": "National Cancer Institute",
+      "title": "DAYBreak CLL-306 trial eligibility and status",
+      "published_date": "2026",
+      "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2026-05846&r=1",
+      "type": "trial_registry",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "nrix_roche_close",
+      "publisher": "Nurix",
+      "title": "Roche collaboration closing announcement",
+      "published_date": "2026-07-21",
+      "url": "https://ir.nurixtx.com/news-releases/news-release-details/nurix-therapeutics-announces-hsr-clearance-global-collaboration/",
+      "type": "company_release",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "nrix_roche_terms",
+      "publisher": "Nurix",
+      "title": "Roche partnership economics presentation, page 8",
+      "published_date": "2026-11",
+      "url": "https://ir.nurixtx.com/static-files/ef2b5894-6dc0-4e73-9c6b-9d6269cf58c7#page=8",
+      "type": "company_presentation",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "fda_pirtobrutinib_2025",
+      "publisher": "FDA",
+      "title": "Pirtobrutinib traditional approval in post-covalent BTKi CLL/SLL",
+      "published_date": "2025-12-03",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-pirtobrutinib-chronic-lymphocytic-leukemia-and-small-lymphocytic",
+      "type": "regulator",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "fda_pirtobrutinib_2026",
+      "publisher": "FDA",
+      "title": "Pirtobrutinib approval for previously untreated CLL/SLL without known 17p deletion",
+      "published_date": "2026-10-02",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-pirtobrutinib-previously-untreated-chronic-lymphocytic-leukemia-or-small-lymphocytic",
+      "type": "regulator",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "beone_q3_2026",
+      "publisher": "BeOne Medicines",
+      "title": "Q3 2026 update, including tacabrutideg",
+      "published_date": "2026-11",
+      "url": "https://ir.beonemedicines.com/news/BeOne-Medicines-Announces-Third-Quarter-2026-Financial-Results-and-Business-Updates/090a271d-e1d2-4195-b14c-36ffab8c3614%20",
+      "type": "company_release",
+      "accessed_date": "2026-12-23"
+    }
+  ]
+}
