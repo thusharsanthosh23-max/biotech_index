@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-23",
+  "status": "partial_research_inputs_not_forecast_ready",
+  "programs": [
+    {
+      "program_id": "IONS_OLEZARSEN_US_FCS",
+      "metrics": [
+        {
+          "field": "annual_wac",
+          "value": 40000,
+          "unit": "USD",
+          "classification": "reported",
+          "source_ids": [
+            "ions_wac_2026"
+          ],
+          "notes": "Effective April 1 2026; same price across FCS/sHTG."
+        },
+        {
+          "field": "diagnosed_eligible_patients",
+          "value": null,
+          "unit": "patients",
+          "classification": "missing",
+          "source_ids": [],
+          "notes": "Requires FCS claims/prevalence and genetic diagnosis funnel."
+        },
+        {
+          "field": "net_annual_price",
+          "value": null,
+          "unit": "USD",
+          "classification": "missing",
+          "source_ids": [],
+          "notes": "WAC is not net."
+        },
+        {
+          "field": "fcs_estimated_prevalence_low",
+          "value": 1,
+          "unit": "per_million_people",
+          "classification": "reported",
+          "source_ids": [
+            "fda_plozasiran_2025"
+          ],
+          "notes": "FDA estimated prevalence; not US diagnosed eligible count."
+        },
+        {
+          "field": "fcs_estimated_prevalence_high",
+          "value": 10,
+          "unit": "per_million_people",
+          "classification": "reported",
+          "source_ids": [
+            "fda_plozasiran_2025"
+          ],
+          "notes": "FDA estimated prevalence; not US diagnosed eligible count."
+        }
+      ],
+      "risks": [
+        "Redemplo already approved; quarterly vs monthly injection.",
+        "Prior authorization and genetic documentation; restrictions vary by payer."
+      ]
+    },
+    {
+      "program_id": "IONS_OLEZARSEN_US_SHTG",
+      "metrics": [
+        {
+          "field": "us_broad_population_floor",
+          "value": 3000000,
+          "unit": "patients",
+          "classification": "reported",
+          "source_ids": [
+            "ions_esc_2026"
+          ],
+          "notes": "Company estimates >3m; includes FCS."
+        },
+        {
+          "field": "us_high_risk_population_approx",
+          "value": 1000000,
+          "unit": "patients",
+          "classification": "reported",
+          "source_ids": [
+            "ions_esc_2026"
+          ],
+          "notes": "TG >=880 or TG >=500 plus prior AP/other comorbidity; not accessible market."
+        },
+        {
+          "field": "pooled_mixed_shtg_prevalence_gt500",
+          "value": 0.0114,
+          "unit": "fraction",
+          "classification": "reported",
+          "source_ids": [
+            "shtg_epi_review"
+          ],
+          "notes": "Pooled across countries, not US-specific."
+        },
+        {
+          "field": "annual_wac",
+          "value": 40000,
+          "unit": "USD",
+          "classification": "reported",
+          "source_ids": [
+            "ions_wac_2026"
+          ],
+          "notes": "Gross, not net."
+        },
+        {
+          "field": "commercial_plans_policy_share_q3",
+          "value": 0.33,
+          "unit": "fraction",
+          "classification": "reported",
+          "source_ids": [
+            "ions_q3_call"
+          ],
+          "notes": "Management via transcript; plans, not covered lives or paid prescriptions."
+        },
+        {
+          "field": "paid_patient_count",
+          "value": null,
+          "unit": "patients",
+          "classification": "missing",
+          "source_ids": [],
+          "notes": "Need claims/refill data."
+        },
+        {
+          "field": "net_annual_price",
+          "value": null,
+          "unit": "USD",
+          "classification": "missing",
+          "source_ids": [],
+          "notes": "Requires actual rebate/discount data or analyst assumption."
+        }
+      ],
+      "risks": [
+        "Centene policy requires specialist and failure of both fibrate and omega-3 (exceptions apply); Aetna example requires concomitant lipid therapy.",
+        "Company Q3 filing reports most prescriptions require medical exemption.",
+        "Plozasiran sHTG target decision May 2 2027; quantify contingent competitive entry, not automatic approval."
+      ]
+    },
+    {
+      "program_id": "NRIX_BEXOBRUTIDEG_US_CLL_POST_CBTKI",
+      "metrics": [
+        {
+          "field": "post_cbtki_eligible_annual_patients",
+          "value": null,
+          "unit": "patients",
+          "classification": "missing",
+          "source_ids": [],
+          "notes": "Need line-of-therapy claims and progression rates, excluding prior noncovalent inhibitor."
+        },
+        {
+          "field": "comparator_30day_wac_2025",
+          "value": 23042.25,
+          "unit": "USD",
+          "classification": "reported",
+          "source_ids": [
+            "lilly_wac_2025",
+            "fda_pirtobrutinib_2025"
+          ],
+          "notes": "Jaypirca 60 x 100 mg, at 200 mg daily; January 2025—not bexobrutideg pricing or net price."
+        },
+        {
+          "field": "launch_price",
+          "value": null,
+          "unit": "USD",
+          "classification": "missing",
+          "source_ids": [],
+          "notes": "Investigational drug; scenario-based pricing only."
+        }
+      ],
+      "risks": [
+        "Pirtobrutinib approved after covalent BTKi and for defined first-line population; evolving prior-treatment distribution.",
+        "Competition from tacabrutideg; treat comparator efficacy and pricing as distinct evidence."
+      ]
+    },
+    {
+      "program_id": "NRIX_BEXOBRUTIDEG_US_CLL_TRIPLE_EXPOSED",
+      "metrics": [
+        {
+          "field": "triple_exposed_eligible_annual_patients",
+          "value": null,
+          "unit": "patients",
+          "classification": "missing",
+          "source_ids": [],
+          "notes": "Needs claims or treatment-sequence research with previous covalent/noncovalent BTKi and BCL2i."
+        },
+        {
+          "field": "launch_price",
+          "value": null,
+          "unit": "USD",
+          "classification": "missing",
+          "source_ids": [],
+          "notes": "Investigational; no actual price."
+        }
+      ],
+      "risks": [
+        "Pivotal single-arm Phase 2; role of accelerated approval and confirmatory trial needs verification.",
+        "Evaluate alternative salvage therapy / cellular therapy eligibility."
+      ]
+    }
+  ],
+  "asset_level": [
+    {
+      "asset_id": "IONS_OLEZARSEN",
+      "metrics": [
+        {
+          "field": "net_sales_fy2025",
+          "value": 108000000,
+          "unit": "USD",
+          "classification": "reported",
+          "source_ids": [
+            "ions_2025_results"
+          ],
+          "notes": "Full-year FCS-era product sales before price reset."
+        },
+        {
+          "field": "net_sales_q3_2026",
+          "value": 9329000,
+          "unit": "USD",
+          "classification": "reported",
+          "source_ids": [
+            "ions_10q_q3_2026"
+          ],
+          "notes": "Both indications aggregate; not sHTG-only."
+        },
+        {
+          "field": "net_sales_9m_2026",
+          "value": 41003000,
+          "unit": "USD",
+          "classification": "reported",
+          "source_ids": [
+            "ions_10q_q3_2026"
+          ],
+          "notes": "Aggregate."
+        },
+        {
+          "field": "net_sales_guidance_fy2026",
+          "value": 50000000,
+          "unit": "USD",
+          "classification": "management_guidance",
+          "source_ids": [
+            "ions_q3_2026"
+          ],
+          "notes": "Approximate guidance, not actual."
+        },
+        {
+          "field": "reported_patent_protection_at_least_year",
+          "value": 2034,
+          "unit": "year",
+          "classification": "reported",
+          "source_ids": [
+            "ions_10k_2025"
+          ],
+          "notes": "Company belief, not assured market exclusivity."
+        },
+        {
+          "field": "fcs_orphan_exclusivity_end",
+          "value": "2031-12-19",
+          "unit": "date",
+          "classification": "reported",
+          "source_ids": [
+            "fda_olezarsen_orphan"
+          ],
+          "notes": "FCS indication only."
+        }
+      ],
+      "notes": "Use actuals and guidance separately; estimate gross-to-net and normalized COGS; 10-Q discloses previously expensed prelaunch inventory affects current COGS. Patent litigation against Arrowhead pending; no outcome assumed.",
+      "source_ids": [
+        "ions_10q_q3_2026",
+        "arwr_litigation_2026"
+      ]
+    },
+    {
+      "asset_id": "NRIX_BEXOBRUTIDEG",
+      "metrics": [
+        {
+          "field": "us_cll_prevalence_2023",
+          "value": 235781,
+          "unit": "patients",
+          "classification": "reported",
+          "source_ids": [
+            "seer_cll"
+          ],
+          "notes": "CLL only; not CLL/SLL eligible population."
+        },
+        {
+          "field": "us_cll_incidence_2026",
+          "value": 22760,
+          "unit": "patients/year",
+          "classification": "reported",
+          "source_ids": [
+            "seer_cll"
+          ],
+          "notes": "Estimate, not treatment starts."
+        },
+        {
+          "field": "expected_patent_expirations_min",
+          "value": 2039,
+          "unit": "year",
+          "classification": "reported",
+          "source_ids": [
+            "nrix_10k_2025"
+          ],
+          "notes": "Includes issued and potential pending patents."
+        },
+        {
+          "field": "expected_patent_expirations_max",
+          "value": 2044,
+          "unit": "year",
+          "classification": "reported",
+          "source_ids": [
+            "nrix_10k_2025"
+          ],
+          "notes": "Not guaranteed exclusivity."
+        }
+      ],
+      "notes": "Roche deal rights in asset registry; validate against filed agreement. Do not use total CLL prevalence as market; model incident and prevalent flows by line and treatment history.",
+      "source_ids": [
+        "nrix_roche_8k"
+      ]
+    }
+  ]
+}

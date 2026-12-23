@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-23",
+  "asset_id": "IONS_OLEZARSEN",
+  "classification": "external_analyst_estimates_user_supplied_not_independently_verified",
+  "source_ids": [
+    "sa_aquilina_user"
+  ],
+  "inputs": {
+    "high_risk_population": 1000000,
+    "annual_revenue_per_treated_patient_usd": 40000,
+    "peak_treated_patient_years": 25000,
+    "peak_revenue_usd": 1000000000,
+    "required_return_fraction": 0.097,
+    "forecast_end_year": 2045
+  },
+  "caveats": [
+    "User-provided summary; article model and precise definitions not independently retrieved.",
+    "Company WAC is $40k; treating this as net is unsupported. High-risk population supported as company estimate, not diagnosed eligible cohort.",
+    "No product margin, adoption ramp, exclusivity or terminal method disclosed in supplied summary."
+  ],
+  "independent_arithmetic": [
+    {
+      "net_price_usd": 40000,
+      "patient_years_for_1bn": 25000
+    },
+    {
+      "net_price_usd": 32000,
+      "patient_years_for_1bn": 31250
+    },
+    {
+      "net_price_usd": 24000,
+      "patient_years_for_1bn": 41666.6666667
+    }
+  ],
+  "notes": "Illustrative arithmetic, not pricing assumptions or forecasts. At 20% and 40% deductions from WAC, $1bn requires 3.125% and 4.167% of the 1m denominator in treated patient-years."
+}

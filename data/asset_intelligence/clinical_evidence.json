@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-23",
+  "notes": "Research snapshot; observations are not head-to-head comparisons. Historical success rates are population-level priors, not asset predictions.",
+  "records": [
+    {
+      "record_id": "balance",
+      "program_ids": [
+        "IONS_OLEZARSEN_US_FCS"
+      ],
+      "trial": "BALANCE",
+      "trial_id": "NCT04568434",
+      "design": "Phase 3 randomized placebo controlled; genetically confirmed FCS",
+      "n_randomized": 66,
+      "observations": [
+        {
+          "endpoint": "TG change vs placebo",
+          "dose": "80 mg monthly",
+          "time": "6 months",
+          "value": -43.5,
+          "unit": "percentage_points",
+          "ci95": [
+            -69.1,
+            -17.9
+          ],
+          "p": "<0.001"
+        },
+        {
+          "endpoint": "acute pancreatitis rate ratio",
+          "dose": "pooled 50 and 80 mg",
+          "time": "53 weeks",
+          "value": 0.12,
+          "unit": "ratio",
+          "ci95": [
+            0.02,
+            0.66
+          ],
+          "events": {
+            "placebo": 11,
+            "olezarsen_50mg": 1,
+            "olezarsen_80mg": 1
+          }
+        }
+      ],
+      "source_ids": [
+        "balance_nejm"
+      ],
+      "caveats": "Small trial; pancreatitis result pooled doses; FCS label is TG reduction, not a separate pancreatitis indication."
+    },
+    {
+      "record_id": "core",
+      "program_ids": [
+        "IONS_OLEZARSEN_US_SHTG"
+      ],
+      "trial": "CORE and CORE2",
+      "trial_ids": [
+        "NCT05079919",
+        "NCT05552326"
+      ],
+      "design": "Phase 3 randomized placebo-controlled sHTG",
+      "n_primary_analysis": 1061,
+      "observations": [
+        {
+          "endpoint": "placebo-adjusted TG change",
+          "arm": "CORE 50 mg",
+          "value": -62.9,
+          "unit": "percentage_points",
+          "time": "6 months"
+        },
+        {
+          "endpoint": "placebo-adjusted TG change",
+          "arm": "CORE 80 mg",
+          "value": -72.2,
+          "unit": "percentage_points",
+          "time": "6 months"
+        },
+        {
+          "endpoint": "placebo-adjusted TG change",
+          "arm": "CORE2 50 mg",
+          "value": -49.2,
+          "unit": "percentage_points",
+          "time": "6 months"
+        },
+        {
+          "endpoint": "placebo-adjusted TG change",
+          "arm": "CORE2 80 mg",
+          "value": -54.5,
+          "unit": "percentage_points",
+          "time": "6 months"
+        },
+        {
+          "endpoint": "pooled acute pancreatitis rate ratio",
+          "value": 0.15,
+          "unit": "ratio",
+          "ci95": [
+            0.05,
+            0.4
+          ],
+          "p": "<0.001"
+        }
+      ],
+      "safety": "More liver enzyme elevations and thrombocytopenia at 80 mg; dose-related hepatic fat increase.",
+      "source_ids": [
+        "core_nejm",
+        "fda_olezarsen_2026"
+      ]
+    },
+    {
+      "record_id": "palisade",
+      "program_ids": [
+        "IONS_OLEZARSEN_US_FCS"
+      ],
+      "competitor": "plozasiran",
+      "trial": "PALISADE",
+      "trial_id": "NCT05089084",
+      "design": "Phase 3 randomized placebo-controlled persistent chylomicronemia, with or without genetic diagnosis",
+      "n_randomized": 75,
+      "observations": [
+        {
+          "endpoint": "acute pancreatitis odds ratio",
+          "value": 0.17,
+          "unit": "odds_ratio",
+          "ci95": [
+            0.03,
+            0.94
+          ],
+          "p": "0.03"
+        }
+      ],
+      "source_ids": [
+        "palisade_nejm",
+        "fda_plozasiran_2025"
+      ],
+      "caveats": "Different patient inclusion, endpoint metric and timepoint from BALANCE."
+    },
+    {
+      "record_id": "shasta",
+      "program_ids": [
+        "IONS_OLEZARSEN_US_SHTG"
+      ],
+      "competitor": "plozasiran",
+      "trial": "SHASTA-3 and SHASTA-4",
+      "design": "Phase 3 sHTG; company-reported pivotal data",
+      "observations": [
+        {
+          "endpoint": "median TG reduction from baseline",
+          "arm": "SHASTA-3 25 mg",
+          "value": -79,
+          "unit": "percent",
+          "time": "12 months"
+        },
+        {
+          "endpoint": "median TG reduction from baseline",
+          "arm": "SHASTA-4 25 mg",
+          "value": -81,
+          "unit": "percent",
+          "time": "12 months"
+        },
+        {
+          "endpoint": "pooled acute pancreatitis rate ratio",
+          "value": 0.22,
+          "unit": "ratio",
+          "ci95": [
+            0.07,
+            0.67
+          ],
+          "p": "0.008"
+        },
+        {
+          "endpoint": "all treatment-emergent adverse events",
+          "arm": "plozasiran and placebo, each",
+          "value": 73,
+          "unit": "percent"
+        }
+      ],
+      "source_ids": [
+        "shasta_2026",
+        "arwr_shtg_2026"
+      ],
+      "caveats": "Baseline median changes cannot be ranked against placebo-adjusted least-squares means. sHTG approval pending; PDUFA May 2 2027 is target, not guaranteed."
+    },
+    {
+      "record_id": "bex_ash",
+      "program_ids": [
+        "NRIX_BEXOBRUTIDEG_US_CLL_POST_CBTKI",
+        "NRIX_BEXOBRUTIDEG_US_CLL_TRIPLE_EXPOSED"
+      ],
+      "trial": "NX-5948-301",
+      "trial_id": "NCT05131022",
+      "design": "Phase 1a/1b, noncomparative dose cohort 600 mg daily",
+      "observations": [
+        {
+          "endpoint": "ORR prior covalent BTKi",
+          "value": 83.3,
+          "unit": "percent",
+          "n_evaluable": 66,
+          "n_responders": 55,
+          "ci95": [
+            72.1,
+            91.4
+          ],
+          "median_follow_up_months": 16.3
+        },
+        {
+          "endpoint": "PFS at 18 months",
+          "value": 54,
+          "unit": "percent",
+          "n_evaluable": 68,
+          "ci95": [
+            37.4,
+            67.9
+          ],
+          "median_follow_up_months": 13.8
+        },
+        {
+          "endpoint": "ORR triple-class-exposed",
+          "value": 58.3,
+          "unit": "percent",
+          "n_evaluable": 12,
+          "n_responders": 7,
+          "ci95": [
+            27.7,
+            84.8
+          ]
+        }
+      ],
+      "source_ids": [
+        "nrix_ash_2026"
+      ],
+      "caveats": "Company-reported early trial, wide triple-exposed confidence interval; response subgroup and PFS cohort differ. No demonstrated superiority."
+    },
+    {
+      "record_id": "jaypirca_bruin321",
+      "program_ids": [
+        "NRIX_BEXOBRUTIDEG_US_CLL_POST_CBTKI"
+      ],
+      "competitor": "pirtobrutinib",
+      "trial": "BRUIN-CLL-321",
+      "trial_id": "NCT04666038",
+      "design": "Randomized active-controlled, prior covalent BTKi and no prior noncovalent BTKi",
+      "n_randomized": 238,
+      "observations": [
+        {
+          "endpoint": "median PFS",
+          "arm": "pirtobrutinib",
+          "value": 11.2,
+          "unit": "months",
+          "ci95": [
+            9.5,
+            11.4
+          ]
+        },
+        {
+          "endpoint": "median PFS",
+          "arm": "investigator choice",
+          "value": 8.7,
+          "unit": "months",
+          "ci95": [
+            7.2,
+            10.2
+          ]
+        },
+        {
+          "endpoint": "PFS hazard ratio vs investigator choice",
+          "value": 0.58,
+          "unit": "ratio",
+          "ci95": [
+            0.38,
+            0.89
+          ]
+        }
+      ],
+      "source_ids": [
+        "fda_pirtobrutinib_2025"
+      ],
+      "caveats": "Direct bexobrutideg comparison in DAYBreak CLL-306 is pending."
+    },
+    {
+      "record_id": "taca_ash",
+      "program_ids": [
+        "NRIX_BEXOBRUTIDEG_US_CLL_POST_CBTKI",
+        "NRIX_BEXOBRUTIDEG_US_CLL_TRIPLE_EXPOSED"
+      ],
+      "competitor": "tacabrutideg",
+      "trial": "CaDAnCe-101",
+      "design": "Phase 1 company-reported R/R CLL/SLL",
+      "observations": [
+        {
+          "endpoint": "ORR at recommended phase 2 dose",
+          "value": 94.1,
+          "unit": "percent",
+          "dose": "200 mg"
+        },
+        {
+          "endpoint": "ORR across doses",
+          "value": 85.1,
+          "unit": "percent"
+        }
+      ],
+      "source_ids": [
+        "beone_ash_2026"
+      ],
+      "caveats": "Do not rank ORR across trials; subgroup denominators and follow-up require full abstract."
+    }
+  ],
+  "historical_pos": [
+    {
+      "population": "hematologic oncology",
+      "period": "2011–2020",
+      "phase2_to_phase3": 0.278,
+      "phase3_to_submission": 0.6,
+      "submission_to_approval": 0.9,
+      "source_ids": [
+        "bio_2021"
+      ],
+      "caveats": "For CLL-306 broad historical approval prior = 54%; not calibrated to asset evidence. CLL-201 accelerated approval path differs; no simple Phase 2→3 prior applied. Need explicit regulatory pathway and confirmatory risk."
+    }
+  ]
+}

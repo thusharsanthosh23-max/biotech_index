@@ -99,6 +99,213 @@
       "url": "https://ir.beonemedicines.com/news/BeOne-Medicines-Announces-Third-Quarter-2026-Financial-Results-and-Business-Updates/090a271d-e1d2-4195-b14c-36ffab8c3614%20",
       "type": "company_release",
       "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "ions_wac_2026",
+      "publisher": "Ionis",
+      "title": "TRYNGOLZA WAC price statement",
+      "published_date": "2026-03-25",
+      "url": "https://ir.ionis.com/static-files/ebde7dc2-f02f-4285-813c-fb744951c848",
+      "type": "company_release",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "ions_10q_q3_2026",
+      "publisher": "Ionis",
+      "title": "Q3 2026 10-Q",
+      "published_date": "2026-11-09",
+      "url": "https://ir.ionis.com/node/35211/ixbrl-viewer",
+      "type": "company_filing",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "ions_2025_results",
+      "publisher": "Ionis",
+      "title": "2025 full-year results",
+      "published_date": "2026-02-25",
+      "url": "https://ir.ionis.com/node/34176",
+      "type": "company_release",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "ions_esc_2026",
+      "publisher": "Ionis",
+      "title": "ESC data and high-risk sHTG definition",
+      "published_date": "2026-08",
+      "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-present-new-data-strengthening-leadership-management",
+      "type": "company_release",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "balance_nejm",
+      "publisher": "Stroes et al.",
+      "title": "Olezarsen, Acute Pancreatitis, and Familial Chylomicronemia Syndrome",
+      "published_date": "2024-04-07",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2400201",
+      "type": "peer_reviewed",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "core_nejm",
+      "publisher": "CORE investigators",
+      "title": "Olezarsen for Managing Severe Hypertriglyceridemia and Pancreatitis Risk",
+      "published_date": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41211918/",
+      "type": "peer_reviewed",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "palisade_nejm",
+      "publisher": "Watts et al.",
+      "title": "Plozasiran for Managing Persistent Chylomicronemia and Pancreatitis Risk",
+      "published_date": "2024-09-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39225259/",
+      "type": "peer_reviewed",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "shasta_2026",
+      "publisher": "Arrowhead",
+      "title": "SHASTA-3/4 Phase 3 data",
+      "published_date": "2026-08-30",
+      "url": "https://ir.arrowheadpharma.com/news-releases/news-release-details/arrowhead-pharmaceuticals-presents-phase-3-shasta-3-and-shasta-4",
+      "type": "company_release",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "shtg_epi_review",
+      "publisher": "Baass et al.",
+      "title": "Prevalence, incidence, and definition of severe hypertriglyceridemia",
+      "published_date": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41073238/",
+      "type": "peer_reviewed",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "shtg_risk_2025",
+      "publisher": "Lipids in Health and Disease",
+      "title": "Rates of acute pancreatitis and cardiovascular events in US clinical practice",
+      "published_date": "2025",
+      "url": "https://link.springer.com/article/10.1186/s12944-025-02658-8",
+      "type": "peer_reviewed",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "centene_policy",
+      "publisher": "Centene",
+      "title": "CP.PHAR.689 Olezarsen policy",
+      "published_date": "2026-08",
+      "url": "https://www.ambetterhealth.com/content/dam/centene/policies/pharmacy-policies/phar/CP.PHAR.689.pdf",
+      "type": "payer_policy",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "aetna_policy",
+      "publisher": "Aetna Better Health",
+      "title": "Olezarsen coverage policy",
+      "published_date": "2026-11-16",
+      "url": "https://ru.aetnabetterhealth.com/content/dam/aetna/medicaid/pdfs/formulary/guidelines/Tryngolza-Aetna-Medicaid-Policy-ua.pdf",
+      "type": "payer_policy",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "ions_10k_2025",
+      "publisher": "SEC EDGAR / Ionis",
+      "title": "2025 Form 10-K patent disclosure",
+      "published_date": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000115/form10k.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "fda_olezarsen_orphan",
+      "publisher": "FDA",
+      "title": "Orphan exclusivity FCS",
+      "published_date": "2024-12-19",
+      "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=953423",
+      "type": "regulator",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "arwr_litigation_2026",
+      "publisher": "SEC EDGAR / Arrowhead",
+      "title": "Patent litigation disclosure",
+      "published_date": "2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R14.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "seer_cll",
+      "publisher": "NCI SEER",
+      "title": "CLL cancer statistics",
+      "published_date": "2026",
+      "url": "https://seer.cancer.gov/statfacts/html/clyl.html",
+      "type": "regulator_statistics",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "nrix_10k_2025",
+      "publisher": "SEC EDGAR / Nurix",
+      "title": "2025 10-K and patent disclosure",
+      "published_date": "2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000016/nrix-20251130.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "beone_ash_2026",
+      "publisher": "BeOne",
+      "title": "ASH 2026 CLL data",
+      "published_date": "2026-12-13",
+      "url": "https://ir.beonemedicines.com/news/beone-presents-unprecedented-data-at-ash-2026-demonstrating-durable-disease-control-and-deep-responses-across/411a554b-7e0e-43b3-af27-85cda74ae439",
+      "type": "company_release",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "bio_2021",
+      "publisher": "BIO / QLS / Informa",
+      "title": "Clinical Development Success Rates 2011–2020",
+      "published_date": "2021-02",
+      "url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf",
+      "type": "industry_historical",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "lilly_wac_2025",
+      "publisher": "Lilly",
+      "title": "Connecticut prescriber price disclosure for Jaypirca",
+      "published_date": "2025-01",
+      "url": "https://pricinginfo.lilly.com/assets/pdf/Connecticut_Disclosure_Sheet-Jaypirca.pdf",
+      "type": "manufacturer_price_disclosure",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "nrix_roche_8k",
+      "publisher": "SEC EDGAR / Nurix",
+      "title": "Roche agreement Form 8-K",
+      "published_date": "2026-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000030/nrix-20260606.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "ions_q3_call",
+      "publisher": "Ionis management via third-party transcript",
+      "title": "Q3 2026 earnings call",
+      "published_date": "2026-11-09",
+      "url": "https://finance.yahoo.com/quote/ISI.SG/earnings/ISI.SG-Q3-2026-earnings_call-718286.html",
+      "type": "management_transcript_secondary",
+      "accessed_date": "2026-12-23"
+    },
+    {
+      "source_id": "sa_aquilina_user",
+      "publisher": "Seeking Alpha / Gary Aquilina",
+      "title": "Ionis Pharmaceuticals: The Price Already Bakes In Tryngolza's Rebuild",
+      "published_date": "unknown",
+      "url": "https://seekingalpha.com/article/4975139-ionis-pharmaceuticals-the-price-already-bakes-in-tryngolzas-rebuild",
+      "type": "user_supplied_secondary_unverified",
+      "accessed_date": null
     }
   ]
 }
