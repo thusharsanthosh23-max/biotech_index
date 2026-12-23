@@ -34,14 +34,14 @@ with st.sidebar:
     st.markdown("<div class='section-label'>Navigation</div>", unsafe_allow_html=True)
 
     page = st.radio("", [
-        "📊 Dashboard",
-        "📈 Index Performance",
-        "🏢 Holdings",
+        "Dashboard",
+        "Index Performance",
+        "Holdings",
         "📅 Catalyst Calendar",
-        "🔬 Company Deep Dive",
-        "🧪 Pipeline",
+        "Company Deep Dive",
+        "Pipeline",
         "⭐ Score Breakdown",
-        "📋 Methodology",
+        "Methodology",
     ], label_visibility="collapsed")
 
     st.markdown("---")
