@@ -342,6 +342,33 @@
       "url": "https://www.fda.gov/about-fda/oncology-center-excellence/project-confirm",
       "type": "regulator",
       "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "irs_corporate_tax",
+      "publisher": "IRS",
+      "title": "Internal Revenue Manual 21.7.4.4.4.7, corporate tax computation",
+      "published_date": "2026-05-08",
+      "url": "https://www.irs.gov/irm/part21/irm_21-007-004r",
+      "type": "government",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "hsiue_oncology_trial_cost_2020",
+      "publisher": "Clinical Trials",
+      "title": "Estimated costs of pivotal trials for U.S. FDA-approved cancer drugs, 2015\u20132017",
+      "published_date": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32114790/",
+      "type": "peer_reviewed",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "moore_trial_cost_2020",
+      "publisher": "BMJ Open",
+      "title": "Variation in estimated costs of pivotal clinical benefit trials supporting US approval, 2015\u20132017",
+      "published_date": "2020",
+      "url": "https://bmjopen.bmj.com/content/10/6/e038863.full",
+      "type": "peer_reviewed",
+      "accessed_date": "2026-12-24"
     }
   ]
 }

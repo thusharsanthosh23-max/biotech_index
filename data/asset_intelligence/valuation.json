@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-24",
+  "valuation_date": "2026-12-31",
+  "classification": "illustrative_partial_asset_cash_flow_valuation",
+  "terminal_year": 2060,
+  "discount_rate": 0.1,
+  "cash_tax_rate": 0.21,
+  "tax_source_ids": [
+    "irs_corporate_tax"
+  ],
+  "discount_rate_note": "Analyst assumption, not measured company WACC. Explicit clinical PoS replaces adding arbitrary clinical risk premium; test 8\u201312%.",
+  "terminal_note": "Explicit commercial tail through 2060 using forecast erosion; zero residual/terminal value thereafter, no perpetual growth. Review tail significance.",
+  "scope_note": "US sales only, with modeled remaining global CLL development budgets and applicable contractual shares. Excludes other products/indications, ex-US royalties, future milestones, upfront cash, balance sheet and corporate overhead. Not a company valuation or share-price target.",
+  "cost_benchmarks": {
+    "oncology_cost_per_patient_usd_2015_2017": 100271,
+    "active_control_trial_median_usd_2015_2017": 67600000,
+    "orr_trial_median_usd_2015_2017": 17700000,
+    "source_ids": [
+      "hsiue_oncology_trial_cost_2020",
+      "moore_trial_cost_2020"
+    ],
+    "notes": "Historical modeled trial estimates for approved oncology drugs; not actual NRIX spending, not inflation-adjusted. Remaining budget, manufacturing and regulatory amounts are judgment."
+  },
+  "programs": {
+    "IONS_OLEZARSEN_US_FCS": {
+      "cogs_fraction": 0.15,
+      "variable_sga_fraction": 0.22,
+      "ongoing_medical_rd_fraction": 0.05,
+      "net_reinvestment_fraction": 0.03,
+      "launch_support_annual_usd": 2000000.0,
+      "launch_support_years": 4,
+      "remaining_pivotal_cost_usd": 0,
+      "submission_cmc_cost_usd": 0,
+      "incremental_confirmatory_cost_usd": 0,
+      "source_ids": [
+        "ions_10q_q3_2026",
+        "ions_q3_2026"
+      ],
+      "assumption_note": "All costs illustrative, no disclosed normalized indication-level margins. Fixed launch support allocated once by indication; no remaining pivotal budget modeled for approved indications."
+    },
+    "IONS_OLEZARSEN_US_SHTG": {
+      "cogs_fraction": 0.15,
+      "variable_sga_fraction": 0.22,
+      "ongoing_medical_rd_fraction": 0.05,
+      "net_reinvestment_fraction": 0.03,
+      "launch_support_annual_usd": 25000000.0,
+      "launch_support_years": 4,
+      "remaining_pivotal_cost_usd": 0,
+      "submission_cmc_cost_usd": 0,
+      "incremental_confirmatory_cost_usd": 0,
+      "source_ids": [
+        "ions_10q_q3_2026",
+        "ions_q3_2026"
+      ],
+      "assumption_note": "Normalized manufacturing and allocated incremental marketing/medical cost assumptions; filing warns recent reported COGS understates full manufacturing costs."
+    },
+    "NRIX_BEXOBRUTIDEG_US_CLL_POST_CBTKI": {
+      "cogs_fraction": 0.12,
+      "variable_sga_fraction": 0.22,
+      "ongoing_medical_rd_fraction": 0.05,
+      "net_reinvestment_fraction": 0.03,
+      "launch_support_annual_usd": 18000000.0,
+      "launch_support_years": 3,
+      "remaining_pivotal_cost_usd": 70000000.0,
+      "submission_cmc_cost_usd": 15000000.0,
+      "incremental_confirmatory_cost_usd": 0,
+      "source_ids": [
+        "nrix_ash_deck_2026",
+        "nrix_roche_8k",
+        "hsiue_oncology_trial_cost_2020",
+        "moore_trial_cost_2020"
+      ],
+      "assumption_note": "Illustrative worldwide remaining CLL-306 budget: 620 planned \u00d7 roughly $100k historical oncology cost per patient, rounded upward for uncertainty; $70M remaining (not disclosed) plus $15M filing/CMC. US incremental operating assumptions not reported."
+    },
+    "NRIX_BEXOBRUTIDEG_US_CLL_TRIPLE_EXPOSED": {
+      "cogs_fraction": 0.12,
+      "variable_sga_fraction": 0.22,
+      "ongoing_medical_rd_fraction": 0.05,
+      "net_reinvestment_fraction": 0.03,
+      "launch_support_annual_usd": 5000000.0,
+      "launch_support_years": 3,
+      "remaining_pivotal_cost_usd": 20000000.0,
+      "submission_cmc_cost_usd": 8000000.0,
+      "incremental_confirmatory_cost_usd": 15000000.0,
+      "source_ids": [
+        "nrix_ash_deck_2026",
+        "nrix_roche_8k",
+        "hsiue_oncology_trial_cost_2020",
+        "fda_project_confirm"
+      ],
+      "assumption_note": "Illustrative remaining $20M pivotal budget informed by historical ORR trial costs, plus $8M filing/CMC and $15M incremental confirmation activities excluding CLL-306 costs; no disclosed budget."
+    }
+  },
+  "sensitivity": {
+    "discount_rates": [
+      0.08,
+      0.1,
+      0.12
+    ],
+    "cogs_delta": [
+      -0.05,
+      0,
+      0.05
+    ],
+    "development_cost_multipliers": [
+      0.75,
+      1,
+      1.25
+    ]
+  },
+  "deal_exclusions": {
+    "NRIX_BEXOBRUTIDEG": {
+      "source_ids": [
+        "nrix_roche_8k",
+        "nrix_roche_close"
+      ],
+      "upfront_treatment": "Already received before valuation date; exclude from future flows.",
+      "milestone_treatment": "Potential future $1.6B cap is across deal and timing/amounts by indication undisclosed; excluded, not assumed worthless.",
+      "royalty_treatment": "Ex-US geography outside commercial scope; royalties excluded.",
+      "reinvestment_treatment": "Assume US commercial profit/loss split applies to modeled net reinvestment as well; precise contract allocations not disclosed."
+    }
+  }
+}
