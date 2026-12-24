@@ -405,6 +405,42 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000048/nrix-20261013xexx991.htm",
       "type": "company_filing",
       "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "ions_2026_deck",
+      "publisher": "Ionis",
+      "title": "Corporate presentation, product opportunities and royalty forecasts",
+      "published_date": "2026",
+      "url": "https://ir.ionispharma.com/static-files/21bb1591-8b81-4eab-bf68-19a5e39e7e5b",
+      "type": "company_presentation",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "rprx_2026q4",
+      "publisher": "Royalty Pharma",
+      "title": "Q4 pre-quarterly update, Spinraza royalty arrangement",
+      "published_date": "2026-12",
+      "url": "https://www.royaltypharma.com/wp-content/uploads/2026/12/RPRX_Pre-Quarterly-2026-Q4-vFinal.pdf",
+      "type": "company_presentation",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "nrix_sanofi_2026",
+      "publisher": "SEC EDGAR / Nurix",
+      "title": "December 2 Form 8-K, STAT6 termination notice",
+      "published_date": "2026-12-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000058/nrix-20261202.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "novartis_lpa_2026",
+      "publisher": "Novartis",
+      "title": "Lp(a)HORIZON phase III topline results",
+      "published_date": "2026",
+      "url": "https://www.novartis.com/news/media-releases/novartis-announces-lpahorizon-phase-iii-topline-results-pelacarsen-patients-elevated-lpa-and-established-cardiovascular-disease-cvd",
+      "type": "company_presentation",
+      "accessed_date": "2026-12-24"
     }
   ]
 }

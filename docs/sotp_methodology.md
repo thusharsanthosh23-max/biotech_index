@@ -1,0 +1,15 @@
+# Company-level SOTP — provisional, December 2026
+
+Run `python -m models.sotp --sensitivity --json sotp.json --annual-csv sotp.csv`.
+No Streamlit price target is published yet. The separate equity readiness audit remains conservative.
+
+- Combine existing indication-level rNPVs with incremental direct sales, retained royalties, partner profit shares and milestones. Keep US and ex-US economics separate; early overlapping programs use incremental rather than gross sales.
+- Annual cash-flow forecasts through 2060, finite erosion rather than perpetual terminal values; 10% required return, 21% tax on positive operating profit; clinical probabilities held at base for central commercial cases. Separate joint commercial/clinical stress scenarios are not statistical confidence intervals.
+- New curves use known recent sales and disclosed sponsor opportunities where available, with explicit analyst estimates for launch timing, peak sales, margin, erosion, stage reach and PoS. Source IDs establish context, not validation of every numeric estimate. New pipeline PoSs are judgmental, not yet independently clinical-model calibrated.
+- SPINRAZA accounts for cash payments to Royalty Pharma until the cumulative contractual cap; the book liability is not deducted again. NRIX Roche upfront is already included in reported cash, so only prospective milestone cash flows are modeled. Roche milestone tranches are hypothetical, not disclosed schedules.
+- Reconcile early total cash expense assumptions against asset-level expenses to calculate an unallocated residual; separately taper post-2029 platform costs. Cost reduction is an analyst scenario, not guidance. Positive asset cash flows taxed without NOL offsets; no central expense tax benefit assumed.
+- Roll cash forward from filing snapshots using estimated year-end balances; subtract principal debt and divide by estimated share equivalents. Show projected negative cash gaps with and without scheduled principal repayments, excluding interest. Funding gap is not added to equity or mechanically converted into dilution; actual financing price, options and convertible settlement remain unresolved.
+- Ex-US CLL uses regional treatment-flow ratios and assumed relative prices, access and launch lag. It is a proxy, not a bottom-up country model; loss-of-exclusivity dates and contract tiers unverified. No automatic valuation of unknown economics; excluded items are returned explicitly.
+- The central range is an evidence-constrained scenario spread, not a probability interval. Cost and required-return one-way sensitivities are separate. A funding gap, missing contractual terms or unverified equity denominator prevents a publication-ready target. No calibration to market share price or forced range narrowing.
+
+Next validation: replace assumed product-level sales curves with patient/price/adoption models, confirm patent and contract terms, independently calibrate clinical PoS, reconcile costs to historical and forward operating guidance, and model financing/conversion. The model is an illustrative SOTP, not an investment recommendation.

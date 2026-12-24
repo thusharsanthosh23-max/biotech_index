@@ -1,0 +1,548 @@
+{
+  "schema_version": 1,
+  "units": "USD millions except shares (millions), rates and calendar years",
+  "as_of": "2026-12-24",
+  "classification": "indicative assumption-driven fair value; not publication-ready",
+  "commercial_peak_multipliers": {
+    "bear": 0.8,
+    "base": 1,
+    "bull": 1.2
+  },
+  "companies": {
+    "IONS": {
+      "cash_at_valuation_m": 1650,
+      "incremental_equivalent_shares_m": 6,
+      "near_term_total_cash_cost_m": {
+        "2027": 1150,
+        "2028": 1050,
+        "2029": 1000
+      },
+      "residual_platform_cost_m": {
+        "2030": 350,
+        "2035": 250,
+        "2040": 120,
+        "2045": 40,
+        "2060": 0
+      },
+      "balance_note": "Year-end cash estimate near management >$1.6bn guidance; 6m incremental shares are an unverified proxy; principal debt retained, no conversion dilution.",
+      "source_ids": [
+        "ions_q3_2026_sec10q",
+        "ions_2026_deck"
+      ],
+      "spinraza": {
+        "product_sales_2027_m": 1650,
+        "erosion_start": 2031,
+        "annual_erosion": 0.22,
+        "royalty_rate": 0.13,
+        "licensor_rate": 0.02,
+        "royalty_sale_eligible_sales_cap_m": 1500,
+        "royalty_sale_share_2027": 0.25,
+        "royalty_sale_share_later": 0.45,
+        "cumulative_payment_cap_m": 550,
+        "prior_payments_m": 190.047,
+        "source_ids": [
+          "ions_10k_2025",
+          "ions_q3_2026_sec10q",
+          "rprx_2026q4",
+          "novartis_lpa_2026"
+        ],
+        "assumption_note": "2027 sales, effective tier and licensor rate are analyst assumptions; cumulative cash paid includes projected Q4 2026; exclude royalty liability from debt bridge because cash payments are modeled."
+      },
+      "components": [
+        {
+          "id": "dawnzera",
+          "name": "DAWNZERA US",
+          "basis": "direct",
+          "launch_year": 2027,
+          "initial_revenue_m": 175,
+          "peak_year": 2033,
+          "peak_revenue_m": 500,
+          "erosion_start": 2039,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.62,
+          "approval_pos": 1,
+          "development_budget_m": 0,
+          "remaining_stage_reach": 1,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_2026_deck"
+          ],
+          "assumption_note": "2026 guidance $110\u2013120m; $500m peak is management potential, ramp and margin judgment."
+        },
+        {
+          "id": "dawnzera_exus",
+          "name": "DAWNZERA ex-US royalty",
+          "basis": "royalty",
+          "launch_year": 2027,
+          "initial_revenue_m": 3,
+          "peak_year": 2034,
+          "peak_revenue_m": 30,
+          "erosion_start": 2039,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.95,
+          "approval_pos": 1,
+          "development_budget_m": 0,
+          "remaining_stage_reach": 1,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_2026_deck"
+          ],
+          "assumption_note": "Owner royalty proxy, undisclosed effective economics; no duplicate US sales."
+        },
+        {
+          "id": "zanvastro",
+          "name": "ZANVASTRO US",
+          "basis": "direct",
+          "launch_year": 2027,
+          "initial_revenue_m": 25,
+          "peak_year": 2033,
+          "peak_revenue_m": 90,
+          "erosion_start": 2039,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.58,
+          "approval_pos": 1,
+          "development_budget_m": 0,
+          "remaining_stage_reach": 1,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_2026_deck"
+          ],
+          "assumption_note": "Q3 launch revenue $2.194m; sponsor >$100m potential, analyst curve."
+        },
+        {
+          "id": "zanvastro_exus",
+          "name": "ZANVASTRO ex-US royalty",
+          "basis": "royalty",
+          "launch_year": 2028,
+          "initial_revenue_m": 1,
+          "peak_year": 2035,
+          "peak_revenue_m": 10,
+          "erosion_start": 2040,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.95,
+          "approval_pos": 0.75,
+          "development_budget_m": 0,
+          "remaining_stage_reach": 1,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_2026_deck"
+          ],
+          "assumption_note": "Illustrative conditional retained royalty; no upfront revenue counted."
+        },
+        {
+          "id": "wainua",
+          "name": "WAINUA polyneuropathy royalty",
+          "basis": "royalty",
+          "launch_year": 2027,
+          "initial_revenue_m": 36,
+          "peak_year": 2034,
+          "peak_revenue_m": 140,
+          "erosion_start": 2040,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.95,
+          "approval_pos": 1,
+          "development_budget_m": 0,
+          "remaining_stage_reach": 1,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_2026_deck"
+          ],
+          "assumption_note": "Q3 royalty $6.847m; post-August cost-sharing change; excludes failed ATTR-CM trial."
+        },
+        {
+          "id": "hibsago",
+          "name": "HIBSAGO royalty",
+          "basis": "royalty",
+          "launch_year": 2027,
+          "initial_revenue_m": 20,
+          "peak_year": 2034,
+          "peak_revenue_m": 200,
+          "erosion_start": 2040,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.95,
+          "approval_pos": 1,
+          "development_budget_m": 0,
+          "remaining_stage_reach": 1,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_2026_deck"
+          ],
+          "assumption_note": "Owner royalty, not global product sales. Net peak below earlier sponsor potential."
+        },
+        {
+          "id": "legacy",
+          "name": "QALSODY and other current royalties",
+          "basis": "royalty",
+          "launch_year": 2027,
+          "initial_revenue_m": 18,
+          "peak_year": 2030,
+          "peak_revenue_m": 25,
+          "erosion_start": 2035,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.95,
+          "approval_pos": 1,
+          "development_budget_m": 0,
+          "remaining_stage_reach": 1,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_2026_deck"
+          ],
+          "assumption_note": "Q3 other royalties $4.4m; conservative legacy runoff."
+        },
+        {
+          "id": "obudanersen",
+          "name": "Obudanersen Angelman",
+          "basis": "direct",
+          "launch_year": 2029,
+          "initial_revenue_m": 45,
+          "peak_year": 2036,
+          "peak_revenue_m": 650,
+          "erosion_start": 2043,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.62,
+          "approval_pos": 0.54,
+          "development_budget_m": 150,
+          "remaining_stage_reach": 0.65,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_2026_deck"
+          ],
+          "assumption_note": "Phase 3; sponsor >$1bn conditional opportunity; analyst peak, probability, costs and timing."
+        },
+        {
+          "id": "sefaxersen",
+          "name": "Sefaxersen IgAN",
+          "basis": "royalty",
+          "launch_year": 2028,
+          "initial_revenue_m": 10,
+          "peak_year": 2035,
+          "peak_revenue_m": 110,
+          "erosion_start": 2042,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.95,
+          "approval_pos": 0.75,
+          "development_budget_m": 0,
+          "remaining_stage_reach": 1,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_2026_deck"
+          ],
+          "assumption_note": "Positive late-stage data; Roche economics; owner royalty below earlier sponsor target."
+        },
+        {
+          "id": "ulefnersen",
+          "name": "Ulefnersen FUS-ALS",
+          "basis": "royalty",
+          "launch_year": 2028,
+          "initial_revenue_m": 3,
+          "peak_year": 2035,
+          "peak_revenue_m": 30,
+          "erosion_start": 2042,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.95,
+          "approval_pos": 0.7,
+          "development_budget_m": 15,
+          "remaining_stage_reach": 0.75,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_2026_deck"
+          ],
+          "assumption_note": "Partnered; small population, owner royalty proxy."
+        },
+        {
+          "id": "salanersen",
+          "name": "Salanersen incremental royalty",
+          "basis": "royalty",
+          "launch_year": 2030,
+          "initial_revenue_m": 4,
+          "peak_year": 2037,
+          "peak_revenue_m": 80,
+          "erosion_start": 2044,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.95,
+          "approval_pos": 0.5,
+          "development_budget_m": 0,
+          "remaining_stage_reach": 1,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_2026_deck"
+          ],
+          "assumption_note": "Incremental royalty net of assumed Spinraza displacement; no full overlapping SMA market."
+        },
+        {
+          "id": "sapablursen",
+          "name": "Sapablursen royalty",
+          "basis": "royalty",
+          "launch_year": 2030,
+          "initial_revenue_m": 4,
+          "peak_year": 2037,
+          "peak_revenue_m": 70,
+          "erosion_start": 2044,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.95,
+          "approval_pos": 0.5,
+          "development_budget_m": 5,
+          "remaining_stage_reach": 0.6,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_2026_deck"
+          ],
+          "assumption_note": "Phase 3 partner economics; illustrative owner royalty and cost."
+        },
+        {
+          "id": "ion775",
+          "name": "ION775 incremental sHTG",
+          "basis": "direct",
+          "launch_year": 2033,
+          "initial_revenue_m": 10,
+          "peak_year": 2040,
+          "peak_revenue_m": 150,
+          "erosion_start": 2047,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.62,
+          "approval_pos": 0.15,
+          "development_budget_m": 75,
+          "remaining_stage_reach": 0.4,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_2026_deck"
+          ],
+          "assumption_note": "Incremental sales net of modeled TRYNGOLZA cannibalization; not independent full market."
+        }
+      ],
+      "milestones": [
+        {
+          "id": "dawnzera_reimbursement",
+          "year": 2028,
+          "amount_m": 20,
+          "probability": 0.65,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_2026_deck"
+          ],
+          "assumption_note": "Disclosed potential reimbursement milestone; timing and probability assumptions."
+        }
+      ],
+      "unquantified": [
+        "TRYNGOLZA ex-US economics",
+        "Other collaboration milestones and platform programs (including diranersen)",
+        "Loss-of-exclusivity dates for new products; modeled erosion dates are proxies",
+        "Pelacarsen and ATTR-CM not included in base after negative trials; possible future programs not valued",
+        "Validated NOL utilization, convertible terms and fully diluted share count"
+      ]
+    },
+    "NRIX": {
+      "cash_at_valuation_m": 970,
+      "incremental_equivalent_shares_m": 5,
+      "near_term_total_cash_cost_m": {
+        "2027": 300,
+        "2028": 260,
+        "2029": 220
+      },
+      "residual_platform_cost_m": {
+        "2030": 100,
+        "2035": 75,
+        "2040": 35,
+        "2045": 15,
+        "2060": 0
+      },
+      "balance_note": "Approximate year-end roll-forward from Aug 31; 5m incremental equivalents unverified. Existing $700m Roche cash upfront not added again.",
+      "source_ids": [
+        "nrix_q3_2026_10q",
+        "nrix_q3_2026_results"
+      ],
+      "ex_us_cll": {
+        "us_2l_plus_starts": 19000,
+        "major_market_2l_plus_starts": 60000,
+        "ex_us_relative_net_price": 0.45,
+        "access_capture_factor": 0.75,
+        "lag_years": 2,
+        "royalty_rate": 0.15,
+        "source_ids": [
+          "nrix_jpm_2026_treatment_flow",
+          "nrix_roche_8k"
+        ],
+        "assumption_note": "Uses sponsor regional treatment-start ratio, then analyst regional price, access and timing; not verified country-level cohort eligibility or forecasting."
+      },
+      "components": [
+        {
+          "id": "frontline",
+          "name": "Bexobrutideg first-line CLL",
+          "basis": "partner",
+          "launch_year": 2034,
+          "initial_revenue_m": 30,
+          "peak_year": 2041,
+          "peak_revenue_m": 600,
+          "erosion_start": 2047,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.6,
+          "approval_pos": 0.12,
+          "development_budget_m": 160,
+          "remaining_stage_reach": 0.4,
+          "ex_us_peak_sales_m": 500,
+          "source_ids": [
+            "nrix_q3_2026_10q",
+            "nrix_q3_2026_results",
+            "nrix_ash_deck_2026"
+          ],
+          "assumption_note": "Early combination data; incremental first-line cohort, no overlap with pilot post-cBTKi. 40% global development share."
+        },
+        {
+          "id": "other_bcell",
+          "name": "Other B-cell malignancies",
+          "basis": "partner",
+          "launch_year": 2034,
+          "initial_revenue_m": 10,
+          "peak_year": 2041,
+          "peak_revenue_m": 200,
+          "erosion_start": 2047,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.6,
+          "approval_pos": 0.1,
+          "development_budget_m": 90,
+          "remaining_stage_reach": 0.35,
+          "ex_us_peak_sales_m": 160,
+          "source_ids": [
+            "nrix_q3_2026_10q",
+            "nrix_q3_2026_results"
+          ],
+          "assumption_note": "Disjoint malignancies; illustrative sales and low early-stage probability."
+        },
+        {
+          "id": "ms",
+          "name": "Bexobrutideg MS",
+          "basis": "partner",
+          "launch_year": 2035,
+          "initial_revenue_m": 15,
+          "peak_year": 2042,
+          "peak_revenue_m": 500,
+          "erosion_start": 2048,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.6,
+          "approval_pos": 0.08,
+          "development_budget_m": 120,
+          "remaining_stage_reach": 0.35,
+          "ex_us_peak_sales_m": 450,
+          "source_ids": [
+            "nrix_q3_2026_10q",
+            "nrix_q3_2026_results"
+          ],
+          "assumption_note": "Early planned indication; conditional market proxy only."
+        },
+        {
+          "id": "csu",
+          "name": "Bexobrutideg CSU",
+          "basis": "partner",
+          "launch_year": 2035,
+          "initial_revenue_m": 10,
+          "peak_year": 2042,
+          "peak_revenue_m": 300,
+          "erosion_start": 2048,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.6,
+          "approval_pos": 0.1,
+          "development_budget_m": 90,
+          "remaining_stage_reach": 0.35,
+          "ex_us_peak_sales_m": 250,
+          "source_ids": [
+            "nrix_q3_2026_10q",
+            "nrix_q3_2026_results"
+          ],
+          "assumption_note": "Early planned indication; conditional market proxy only."
+        },
+        {
+          "id": "nx1607",
+          "name": "NX-1607",
+          "basis": "direct",
+          "launch_year": 2035,
+          "initial_revenue_m": 10,
+          "peak_year": 2042,
+          "peak_revenue_m": 250,
+          "erosion_start": 2048,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.6,
+          "approval_pos": 0.07,
+          "development_budget_m": 80,
+          "remaining_stage_reach": 0.35,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "nrix_q3_2026_10q",
+            "nrix_q3_2026_results"
+          ],
+          "assumption_note": "Early oncology; illustrative ceiling, PoS and remaining cost."
+        },
+        {
+          "id": "stat6",
+          "name": "STAT6 rights return",
+          "basis": "direct",
+          "launch_year": 2035,
+          "initial_revenue_m": 10,
+          "peak_year": 2042,
+          "peak_revenue_m": 400,
+          "erosion_start": 2048,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.6,
+          "approval_pos": 0.06,
+          "development_budget_m": 100,
+          "remaining_stage_reach": 0.35,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "nrix_sanofi_2026"
+          ],
+          "assumption_note": "Conditional rights reversion following termination notice; no future Sanofi STAT6 milestones."
+        }
+      ],
+      "milestones": [
+        {
+          "id": "roche_development",
+          "year": 2029,
+          "amount_m": 200,
+          "probability": 0.6,
+          "source_ids": [
+            "nrix_roche_8k"
+          ],
+          "assumption_note": "Illustrative event allocation, not disclosed tranche."
+        },
+        {
+          "id": "roche_regulatory",
+          "year": 2031,
+          "amount_m": 300,
+          "probability": 0.54,
+          "source_ids": [
+            "nrix_roche_8k"
+          ],
+          "assumption_note": "Illustrative event allocation, not disclosed tranche."
+        },
+        {
+          "id": "roche_sales",
+          "year": 2033,
+          "amount_m": 300,
+          "probability": 0.3,
+          "source_ids": [
+            "nrix_roche_8k"
+          ],
+          "assumption_note": "Illustrative event allocation, not disclosed tranche."
+        }
+      ],
+      "unquantified": [
+        "Remaining undisclosed Roche milestone allocation (total contractual potential up to $1.6bn)",
+        "Gilead IRAK4, Pfizer and other collaboration economics",
+        "Country-specific CLL patient flows, pricing, royalty tiers and patent expiry",
+        "Actual treasury-stock share equivalents, future financing and collaboration funding obligations"
+      ]
+    }
+  }
+}
