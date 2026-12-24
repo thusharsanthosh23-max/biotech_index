@@ -2,7 +2,7 @@
   "schema_version": 1,
   "units": "USD millions except shares (millions), rates and calendar years",
   "as_of": "2026-12-24",
-  "classification": "indicative assumption-driven fair value; not publication-ready",
+  "classification": "evidence-audited provisional SOTP; not publication-ready",
   "commercial_peak_multipliers": {
     "bear": 0.8,
     "base": 1,
@@ -11,20 +11,19 @@
   "companies": {
     "IONS": {
       "cash_at_valuation_m": 1650,
-      "incremental_equivalent_shares_m": 6,
       "near_term_total_cash_cost_m": {
-        "2027": 1150,
-        "2028": 1050,
-        "2029": 1000
+        "2027": 1337.5,
+        "2028": 1280,
+        "2029": 1200
       },
       "residual_platform_cost_m": {
-        "2030": 350,
-        "2035": 250,
-        "2040": 120,
+        "2030": 720,
+        "2035": 350,
+        "2040": 150,
         "2045": 40,
         "2060": 0
       },
-      "balance_note": "Year-end cash estimate near management >$1.6bn guidance; 6m incremental shares are an unverified proxy; principal debt retained, no conversion dilution.",
+      "balance_note": "Cash estimate $1.65bn within company guidance >$1.6bn. Existing awards use 2025 10-K counts (stale) rather than unverified 6m proxy; cash/stock settlement of notes is conditional.",
       "source_ids": [
         "ions_q3_2026_sec10q",
         "ions_2026_deck"
@@ -68,7 +67,24 @@
             "ions_q3_2026_sec10q",
             "ions_2026_deck"
           ],
-          "assumption_note": "2026 guidance $110\u2013120m; $500m peak is management potential, ramp and margin judgment."
+          "assumption_note": "7000 US patients, reported 75% prophylaxis use; 85% age eligible, dosing mix, net realization and commercial penetration are assumptions. Bottom-up implied revenue checked against 2026 $110\u2013120m guidance and independent $509m peak estimate.",
+          "patient_calibration": {
+            "us_prevalence": 7000,
+            "prophylaxis_fraction": 0.75,
+            "age_eligible_fraction": 0.85,
+            "list_price_per_dose": 57462,
+            "q4w_fraction": 0.65,
+            "q4w_doses_per_year": 13,
+            "q8w_doses_per_year": 6.5,
+            "net_fraction": 0.72,
+            "initial_penetration": 0.08,
+            "peak_penetration": 0.25,
+            "source_ids": [
+              "dawnzera_price_reuters",
+              "dawnzera_market_medcity",
+              "ions_q3_2026"
+            ]
+          }
         },
         {
           "id": "dawnzera_exus",
@@ -173,7 +189,16 @@
             "ions_q3_2026_sec10q",
             "ions_2026_deck"
           ],
-          "assumption_note": "Owner royalty, not global product sales. Net peak below earlier sponsor potential."
+          "assumption_note": "Disclosed 10\u201312% royalties exclude China/HK/Macau. Assumed eligible partner sales $1.5bn peak, 11% mid-tier => $165m owner royalty; independent secondary BMO estimate ~$163m not confirmed peak/year.",
+          "royalty_calibration": {
+            "partner_initial_sales_m": 180,
+            "partner_peak_sales_m": 1500,
+            "royalty_rate": 0.11,
+            "source_ids": [
+              "hibsago_approval_8k",
+              "hibsago_bmo_biospace"
+            ]
+          }
         },
         {
           "id": "legacy",
@@ -321,6 +346,28 @@
             "ions_2026_deck"
           ],
           "assumption_note": "Incremental sales net of modeled TRYNGOLZA cannibalization; not independent full market."
+        },
+        {
+          "id": "legacy_distribution",
+          "name": "TEGSEDI/WAYLIVRA distribution revenue",
+          "basis": "direct",
+          "launch_year": 2027,
+          "initial_revenue_m": 29,
+          "peak_year": 2027,
+          "peak_revenue_m": 29,
+          "erosion_start": 2028,
+          "annual_erosion": 0.15,
+          "owner_margin": 0.45,
+          "approval_pos": 1,
+          "development_budget_m": 0,
+          "remaining_stage_reach": 1,
+          "ex_us_peak_sales_m": 0,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_q3_2026",
+            "ions_10k_2025"
+          ],
+          "assumption_note": "Other commercial revenue $7.317m Q3, distinct from other royalties; runoff and cash margin assumptions."
         }
       ],
       "milestones": [
@@ -334,6 +381,78 @@
             "ions_2026_deck"
           ],
           "assumption_note": "Disclosed potential reimbursement milestone; timing and probability assumptions."
+        },
+        {
+          "id": "hibsago_china_approval",
+          "year": 2027,
+          "amount_m": 35,
+          "probability": 0.7,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_q3_2026",
+            "ions_10k_2025"
+          ],
+          "assumption_note": "Up to $35m on China approval; amount ceiling, time and probability estimate; no China royalties."
+        },
+        {
+          "id": "sefaxersen_nda_acceptance",
+          "year": 2027,
+          "amount_m": 15,
+          "probability": 0.8,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_q3_2026",
+            "ions_10k_2025"
+          ],
+          "assumption_note": "Disclosed $15m NDA acceptance event; timing and probability assumption."
+        },
+        {
+          "id": "biogen_neuro_license",
+          "year": 2028,
+          "amount_m": 15,
+          "probability": 0.4,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_q3_2026",
+            "ions_10k_2025"
+          ],
+          "assumption_note": "Disclosed next $15m license event; timing and probability assumption."
+        },
+        {
+          "id": "zanvastro_exus_approval",
+          "year": 2028,
+          "amount_m": 10,
+          "probability": 0.75,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_q3_2026",
+            "ions_10k_2025"
+          ],
+          "assumption_note": "Up to $10m first ex-US approval; timing and probability assumption."
+        },
+        {
+          "id": "sapablursen_nda_acceptance",
+          "year": 2029,
+          "amount_m": 15,
+          "probability": 0.6,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_q3_2026",
+            "ions_10k_2025"
+          ],
+          "assumption_note": "Disclosed NDA acceptance milestone; timing and probability assumption."
+        },
+        {
+          "id": "salanersen_major_market_approval",
+          "year": 2030,
+          "amount_m": 55,
+          "probability": 0.5,
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_q3_2026",
+            "ions_10k_2025"
+          ],
+          "assumption_note": "Disclosed next $55m milestone on approval in major market; time and probability assumption."
         }
       ],
       "unquantified": [
@@ -341,25 +460,72 @@
         "Other collaboration milestones and platform programs (including diranersen)",
         "Loss-of-exclusivity dates for new products; modeled erosion dates are proxies",
         "Pelacarsen and ATTR-CM not included in base after negative trials; possible future programs not valued",
-        "Validated NOL utilization, convertible terms and fully diluted share count"
+        "Actual year-end equity awards, refinancing terms and future employee dilution; NOL utilization",
+        "Residual collaboration cash collections are assumption-driven and not guaranteed"
+      ],
+      "historical_cost_anchor": {
+        "revenue_guidance_midpoint_m": 887.5,
+        "non_gaap_loss_guidance_midpoint_m": 450,
+        "implied_2026_cost_m": 1337.5,
+        "source_ids": [
+          "ions_q3_2026_sec10q",
+          "ions_q3_2026",
+          "ions_10k_2025"
+        ],
+        "notes": "Revenue plus non-GAAP operating loss; excludes SBC. 2027 flat, modest reductions after; not management forecasts."
+      },
+      "other_collaboration_receipts": {
+        "2027": 100,
+        "2028": 90,
+        "2029": 75,
+        "2030": 60,
+        "2031": 45,
+        "2032": 30,
+        "2033": 20,
+        "2034": 10
+      },
+      "other_collaboration_note": "Contingent cash-collection proxy, not booked revenue. FY2025 collaborative revenue $465.8m less $280m Ono upfront = $185.8m; 9m 2026 $356.567m includes nonrecurring milestones and terminated Roche AD/HD collaborations. Use $100m initial residual, excluding listed forward events and WAINUA cost-sharing. Sensitize to zero. Not contractual.",
+      "equity_awards": {
+        "as_of": "2025-12-31",
+        "options_m": 10.312,
+        "weighted_strike": 45.93,
+        "rsus_m": 4.744,
+        "prsus_m": 0.473,
+        "source_ids": [
+          "ions_10k_2025"
+        ],
+        "note": "Stale award counts; PRSUs at target. Weighted-strike simplified treasury-stock method, not option-by-option."
+      },
+      "debt_schedule": [
+        {
+          "year": 2028,
+          "principal_m": 575,
+          "coupon": 0.0175,
+          "conversion_price": 53.73
+        },
+        {
+          "year": 2030,
+          "principal_m": 770,
+          "coupon": 0,
+          "conversion_price": 98.1
+        }
       ]
     },
     "NRIX": {
       "cash_at_valuation_m": 970,
-      "incremental_equivalent_shares_m": 5,
       "near_term_total_cash_cost_m": {
-        "2027": 300,
-        "2028": 260,
-        "2029": 220
+        "2027": 325,
+        "2028": 300,
+        "2029": 275
       },
       "residual_platform_cost_m": {
-        "2030": 100,
-        "2035": 75,
-        "2040": 35,
+        "2030": 195,
+        "2035": 110,
+        "2040": 45,
         "2045": 15,
         "2060": 0
       },
-      "balance_note": "Approximate year-end roll-forward from Aug 31; 5m incremental equivalents unverified. Existing $700m Roche cash upfront not added again.",
+      "balance_note": "Cash estimate $970m extrapolated from August cash plus normalized burn; actual awards use August 10-Q. Outstanding prefunded warrants included; Roche upfront not added again.",
       "source_ids": [
         "nrix_q3_2026_10q",
         "nrix_q3_2026_results"
@@ -507,42 +673,122 @@
       ],
       "milestones": [
         {
-          "id": "roche_development",
+          "id": "roche_onc_development",
           "year": 2029,
-          "amount_m": 200,
-          "probability": 0.6,
+          "amount_m": 100,
+          "probability": 0.65,
           "source_ids": [
-            "nrix_roche_8k"
+            "nrix_q3_2026_10q",
+            "nrix_q3_2026_results",
+            "nrix_roche_contract"
           ],
-          "assumption_note": "Illustrative event allocation, not disclosed tranche."
+          "assumption_note": "Partial modeled oncology development category; exact events redacted.",
+          "category": "onc_dev"
         },
         {
-          "id": "roche_regulatory",
+          "id": "roche_onc_approval",
           "year": 2031,
-          "amount_m": 300,
+          "amount_m": 140,
           "probability": 0.54,
           "source_ids": [
-            "nrix_roche_8k"
+            "nrix_q3_2026_10q",
+            "nrix_q3_2026_results",
+            "nrix_roche_contract"
           ],
-          "assumption_note": "Illustrative event allocation, not disclosed tranche."
+          "assumption_note": "Partial modeled oncology approval category; exact events redacted.",
+          "category": "onc_approval"
         },
         {
-          "id": "roche_sales",
-          "year": 2033,
-          "amount_m": 300,
+          "id": "roche_onc_launch",
+          "year": 2032,
+          "amount_m": 105,
+          "probability": 0.45,
+          "source_ids": [
+            "nrix_q3_2026_10q",
+            "nrix_q3_2026_results",
+            "nrix_roche_contract"
+          ],
+          "assumption_note": "Partial modeled ex-US oncology launch category; exact events redacted.",
+          "category": "onc_launch"
+        },
+        {
+          "id": "roche_other_development",
+          "year": 2031,
+          "amount_m": 65,
           "probability": 0.3,
           "source_ids": [
-            "nrix_roche_8k"
+            "nrix_q3_2026_10q",
+            "nrix_q3_2026_results",
+            "nrix_roche_contract"
           ],
-          "assumption_note": "Illustrative event allocation, not disclosed tranche."
+          "assumption_note": "Partial modeled redacted development category; event timing/attainment unknown.",
+          "category": "other_dev"
+        },
+        {
+          "id": "roche_other_launch",
+          "year": 2036,
+          "amount_m": 45,
+          "probability": 0.1,
+          "source_ids": [
+            "nrix_q3_2026_10q",
+            "nrix_q3_2026_results",
+            "nrix_roche_contract"
+          ],
+          "assumption_note": "Partial modeled redacted launch category; event timing/attainment unknown.",
+          "category": "other_launch"
+        },
+        {
+          "id": "roche_ex_us_sales",
+          "year": 2035,
+          "amount_m": 175,
+          "probability": 0.2,
+          "source_ids": [
+            "nrix_q3_2026_10q",
+            "nrix_q3_2026_results",
+            "nrix_roche_contract"
+          ],
+          "assumption_note": "Partial modeled ex-US sales category; thresholds redacted, not guaranteed.",
+          "category": "ex_us_sales"
         }
       ],
       "unquantified": [
-        "Remaining undisclosed Roche milestone allocation (total contractual potential up to $1.6bn)",
         "Gilead IRAK4, Pfizer and other collaboration economics",
         "Country-specific CLL patient flows, pricing, royalty tiers and patent expiry",
-        "Actual treasury-stock share equivalents, future financing and collaboration funding obligations"
-      ]
+        "Remaining Roche tranches and exact redacted milestones, sales thresholds and royalty tiers",
+        "Future equity issuance and employee awards; account receivable collection and funding obligations"
+      ],
+      "historical_cost_anchor": {
+        "nine_month_operating_cashflow_m": 447.144,
+        "roche_upfront_m": 700,
+        "normalized_annual_operating_cash_burn_m": 337.1413333333,
+        "source_ids": [
+          "nrix_q3_2026_10q",
+          "nrix_q3_2026_results",
+          "nrix_roche_contract"
+        ],
+        "notes": "Approximate net burn; not gross expenses. Includes one-off transaction costs and collaboration timing. Gross forecast assumes modest expected receipts and Roche cost sharing."
+      },
+      "other_collaboration_receipts": {},
+      "equity_awards": {
+        "as_of": "2026-08-31",
+        "options_m": 12.919811,
+        "weighted_strike": 16.12,
+        "rsus_m": 2.765459,
+        "prsus_m": 0,
+        "source_ids": [
+          "nrix_q3_2026_10q"
+        ],
+        "note": "Weighted-strike treasury-stock proxy, RSUs assumed vest."
+      },
+      "debt_schedule": [],
+      "roche_milestone_category_caps_m": {
+        "onc_dev": 160,
+        "onc_approval": 280,
+        "other_dev": 130,
+        "onc_launch": 210,
+        "other_launch": 90,
+        "ex_us_sales": 710
+      }
     }
   }
 }

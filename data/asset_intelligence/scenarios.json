@@ -99,7 +99,7 @@
           "ramp_years": 5,
           "access_fraction": 0.7,
           "gross_to_net": 0.2,
-          "annual_retention": 0.55,
+          "annual_retention": 0.6,
           "initial_capture": 0.12,
           "peak_capture": 0.28,
           "first_erosion_year": 2041,
@@ -116,9 +116,10 @@
             "beone_ash_2026",
             "nrix_10k_2025",
             "cll_real_world_2024",
-            "nrix_jpm_2026_treatment_flow"
+            "nrix_jpm_2026_treatment_flow",
+            "nrix_ash_2026_sec"
           ],
-          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity.",
+          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity. Annual on-treatment retention 60% is judgment from 12-month PFS 66.6% less a roughly 10% relative attrition haircut; PFS is not treatment duration, so this is a proxy rather than measured persistence. Triple-exposed retention remains separate.",
           "flow_reference": "treated_line",
           "second_line_eligible_fraction": 0.4,
           "third_plus_line_eligible_fraction": 0.35
@@ -243,7 +244,7 @@
           "ramp_years": 5,
           "access_fraction": 0.7,
           "gross_to_net": 0.2,
-          "annual_retention": 0.55,
+          "annual_retention": 0.6,
           "initial_capture": 0.15,
           "peak_capture": 0.35,
           "first_erosion_year": 2041,
@@ -260,9 +261,10 @@
             "beone_ash_2026",
             "nrix_10k_2025",
             "cll_real_world_2024",
-            "nrix_jpm_2026_treatment_flow"
+            "nrix_jpm_2026_treatment_flow",
+            "nrix_ash_2026_sec"
           ],
-          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity.",
+          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity. Annual on-treatment retention 60% is judgment from 12-month PFS 66.6% less a roughly 10% relative attrition haircut; PFS is not treatment duration, so this is a proxy rather than measured persistence. Triple-exposed retention remains separate.",
           "flow_reference": "treated_line",
           "second_line_eligible_fraction": 0.4,
           "third_plus_line_eligible_fraction": 0.35
@@ -387,7 +389,7 @@
           "ramp_years": 5,
           "access_fraction": 0.7,
           "gross_to_net": 0.2,
-          "annual_retention": 0.55,
+          "annual_retention": 0.6,
           "initial_capture": 0.18,
           "peak_capture": 0.42,
           "first_erosion_year": 2041,
@@ -404,9 +406,10 @@
             "beone_ash_2026",
             "nrix_10k_2025",
             "cll_real_world_2024",
-            "nrix_jpm_2026_treatment_flow"
+            "nrix_jpm_2026_treatment_flow",
+            "nrix_ash_2026_sec"
           ],
-          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity.",
+          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity. Annual on-treatment retention 60% is judgment from 12-month PFS 66.6% less a roughly 10% relative attrition haircut; PFS is not treatment duration, so this is a proxy rather than measured persistence. Triple-exposed retention remains separate.",
           "flow_reference": "treated_line",
           "second_line_eligible_fraction": 0.4,
           "third_plus_line_eligible_fraction": 0.35

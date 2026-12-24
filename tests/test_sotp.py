@@ -39,4 +39,36 @@ class TestSOTP(unittest.TestCase):
             self.assertGreater(vals[0],vals[2])
     def test_financing_gap(self):
         for r in self.summary:
-            self.assertGreaterEqual(r['financing_gap_after_principal_before_interest_m']+1e-8,r['financing_gap_before_debt_service_m'])
+            self.assertGreaterEqual(r['financing_gap_after_principal_and_coupon_m']+1e-8,r['financing_gap_before_debt_service_m'])
+
+class TestCalibration(unittest.TestCase):
+    def test_calibrated_anchors(self):
+        from models.sotp import commercial_anchors,load_sotp
+        _,_,cfg=load_sotp()
+        p={x['id']:x for x in cfg['companies']['IONS']['components']}
+        a,b=commercial_anchors(p['dawnzera'])
+        self.assertGreater(a,115)
+        self.assertTrue(450<b<550)
+        self.assertEqual(commercial_anchors(p['hibsago']),(19.8,165.))
+    def test_claims_and_conversion(self):
+        from models.sotp import equity_waterfall
+        awards=dict(options_m=10,weighted_strike=10,rsus_m=2,prsus_m=0)
+        notes=[dict(year=2028,principal_m=100,conversion_price=20)]
+        p,shares,debt,conv=equity_waterfall(500,0,10,awards,notes)
+        self.assertGreater(p,20)
+        self.assertEqual(debt,0)
+        self.assertEqual(conv,[2028])
+        self.assertAlmostEqual(p*shares,500)
+        p,shares,debt,conv=equity_waterfall(110,0,10,awards,notes)
+        self.assertAlmostEqual(p,10/12)
+        self.assertEqual(debt,100)
+    def test_no_publish_and_current_tax(self):
+        from models.sotp import audit
+        summary,rows=calculate()
+        for r in summary:
+            self.assertIsNone(r['per_share_fair_value'])
+        for ticker in ('IONS','NRIX'):
+            self.assertFalse(audit()[ticker]['publication_ready'])
+            for year in range(2027,2061):
+                rs=[r for r in rows if r['ticker']==ticker and r['year']==year and r['case']=='base']
+                self.assertGreaterEqual(sum(r['cash_tax_m'] for r in rs)+1e-8,0)

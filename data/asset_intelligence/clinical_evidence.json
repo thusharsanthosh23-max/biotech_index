@@ -222,10 +222,18 @@
             27.7,
             84.8
           ]
+        },
+        {
+          "endpoint": "PFS at 12 months",
+          "value": 66.6,
+          "unit": "percent",
+          "n_evaluable": 68,
+          "median_follow_up_months": 13.8
         }
       ],
       "source_ids": [
-        "nrix_ash_2026"
+        "nrix_ash_2026",
+        "nrix_ash_2026_sec"
       ],
       "caveats": "Company-reported early trial, wide triple-exposed confidence interval; response subgroup and PFS cohort differ. No demonstrated superiority."
     },

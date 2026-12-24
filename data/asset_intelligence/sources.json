@@ -441,6 +441,60 @@
       "url": "https://www.novartis.com/news/media-releases/novartis-announces-lpahorizon-phase-iii-topline-results-pelacarsen-patients-elevated-lpa-and-established-cardiovascular-disease-cvd",
       "type": "company_presentation",
       "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "nrix_roche_contract",
+      "publisher": "SEC EDGAR / Nurix",
+      "title": "Executed Roche collaboration agreement, Exhibit 10.1 \u00a7\u00a79.2\u20139.6",
+      "published_date": "2026-06-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000049/nrix-20260831xxex101rochea.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "nrix_ash_2026_sec",
+      "publisher": "SEC EDGAR / Nurix",
+      "title": "ASH 2026 updated clinical results",
+      "published_date": "2026-12-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000061/ex991_nurixpressrelease202.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "dawnzera_price_reuters",
+      "publisher": "Reuters",
+      "title": "DAWNZERA launch price, US HAE estimate and independent peak-sales estimate",
+      "published_date": "2025-08-21",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-fda-approves-ionis-drug-rare-genetic-disorder-2025-08-21/",
+      "type": "news",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "dawnzera_market_medcity",
+      "publisher": "MedCity News",
+      "title": "HAE prophylaxis uptake and switch market from analyst/company comments",
+      "published_date": "2025-08-21",
+      "url": "https://medcitynews.com/2025/08/ionis-dawnzera-fda-approval-hereditary-angioedema-hae-prophylaxis-ions/",
+      "type": "news",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "hibsago_approval_8k",
+      "publisher": "SEC EDGAR / Ionis",
+      "title": "HIBSAGO FDA approval and royalty economics",
+      "published_date": "2026-10-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126040388/ef20084189_8k.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "hibsago_bmo_biospace",
+      "publisher": "BioSpace",
+      "title": "HIBSAGO launch and BMO royalty estimate, secondary coverage",
+      "published_date": "2026-10-20",
+      "url": "https://www.biospace.com/fda/gsk-ionis-win-fda-nod-for-hepatitis-b-functional-cure-that-controls-virus-after-treatment",
+      "type": "news",
+      "accessed_date": "2026-12-24"
     }
   ]
 }
