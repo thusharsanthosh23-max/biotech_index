@@ -102,8 +102,11 @@ def validate(inputs):
                 if p["opening_active"] > pool * p["diagnosed_fraction"] * p["eligible_fraction"]:
                     raise ValueError("Opening patient count exceeds eligible pool")
             elif p["type"] == "incidence":
-                for key in ("incidence_eligible_fraction", "prevalence_backlog_fraction"):
+                keys = ("second_line_eligible_fraction", "third_plus_line_eligible_fraction") if p.get("flow_reference") == "treated_line" else ("incidence_eligible_fraction",)
+                for key in (*keys, "prevalence_backlog_fraction"):
                     bounded(p, key, 0, 1)
+                if p.get("flow_reference") == "treated_line" and p["prevalence_backlog_fraction"] != 0:
+                    raise ValueError("Treatment-line flow must not add a prevalence backlog")
                 bounded(p, "backlog_release_months", 1)
                 if type(p["backlog_release_months"]) is not int:
                     raise ValueError("Backlog release months must be integer")
@@ -111,7 +114,10 @@ def validate(inputs):
                 raise ValueError(f"Unknown model type: {p['type']}")
             reference_price(inputs, p)
         cohorts = [p for pid, p in ps.items() if pid.startswith(CLL)]
-        for key in ("incidence_eligible_fraction", "prevalence_backlog_fraction"):
+        if len({p.get("flow_reference") for p in cohorts}) > 1:
+            raise ValueError("CLL cohorts must use consistent flow denominators")
+        keys = ("second_line_eligible_fraction", "third_plus_line_eligible_fraction") if cohorts and cohorts[0].get("flow_reference") == "treated_line" else ("incidence_eligible_fraction", "prevalence_backlog_fraction")
+        for key in keys:
             if sum(p[key] for p in cohorts) > 1:
                 raise ValueError("CLL cohort shares exceed total population")
 
@@ -125,6 +131,8 @@ def population(inputs, ps, pid, year):
         total = metric(inputs, SHTG, "us_high_risk_population_approx") * p["high_risk_pool_multiplier"]
         total *= (1 + p["annual_population_growth"]) ** (year - start)
         return max(0, total - population(inputs, ps, FCS, year))
+    if p.get("flow_reference") == "treated_line":
+        return sum(metric(inputs, CLL, k) for k in ("us_cll_second_line_treatment_starts_approx", "us_cll_third_plus_line_treatment_starts_approx")) * (1 + p["annual_population_growth"]) ** (year - start)
     return metric(inputs, CLL, "us_cll_incidence_2026") * (1 + p["annual_population_growth"]) ** (year - start)
 
 
@@ -160,8 +168,12 @@ def forecast(inputs=None, scenario="base"):
             capture = p["initial_capture"] + (p["peak_capture"] - p["initial_capture"]) * ramp
             raw_pool = population(inputs, ps, pid, year)
             prevalence = p["type"] == "prevalence"
-            eligible = (raw_pool * p["diagnosed_fraction"] * p["eligible_fraction"] if prevalence
-                        else raw_pool * p["incidence_eligible_fraction"])
+            if prevalence:
+                eligible = raw_pool * p["diagnosed_fraction"] * p["eligible_fraction"]
+            elif p.get("flow_reference") == "treated_line":
+                eligible = (metric(inputs, CLL, "us_cll_second_line_treatment_starts_approx") * p["second_line_eligible_fraction"] + metric(inputs, CLL, "us_cll_third_plus_line_treatment_starts_approx") * p["third_plus_line_eligible_fraction"]) * (1 + p["annual_population_growth"]) ** (year-first)
+            else:
+                eligible = raw_pool * p["incidence_eligible_fraction"]
             backlog = (0 if prevalence else metric(inputs, CLL, "us_cll_prevalence_2023")
                        * p["prevalence_backlog_fraction"])
             opening = active
@@ -195,7 +207,7 @@ def forecast(inputs=None, scenario="base"):
                 "program_id": pid, "year": year, "status": program["status"],
                 "revenue_basis": "US product net sales; conditional on launch" if program["status"] != "approved"
                                  else "US product net sales; illustrative commercial projection",
-                "population_basis": "eligible prevalent stock" if prevalence else "annual eligible incident flow",
+                "population_basis": "eligible prevalent stock" if prevalence else ("annual eligible treatment-line starts" if p.get("flow_reference") == "treated_line" else "annual eligible incident flow"),
                 "raw_population": raw_pool, "eligible_population": eligible,
                 "launch_backlog_offered": backlog_offered,
                 "opening_active": opening, "new_starts": starts, "discontinuations": stops,
@@ -261,3 +273,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

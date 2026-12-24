@@ -217,11 +217,16 @@ def main():
     args=parser.parse_args()
     inputs=load_valuation()
     rows=valuation_rows(inputs)
+    print("Central commercial cases (clinical PoS held at base):")
     for row in summarize(rows):
-        if (row["commercial_case"],row["clinical_case"]) in (("bear","low"),("base","base"),("bull","high")):
+        if row["clinical_case"] == "base":
             print(row["asset_id"],row["commercial_case"],row["clinical_case"],
                   f"owner DCF/rNPV: ${row['pv_expected_owner_cashflow_usd']/1e6:,.1f}m",
                   f"success-only DCF: ${row['pv_owner_success_case_cashflow_usd']/1e6:,.1f}m")
+    print("Combined clinical/commercial stress cases (not central valuation range):")
+    for row in summarize(rows):
+        if (row["commercial_case"],row["clinical_case"]) in (("bear","low"),("bull","high")):
+            print(row["asset_id"],row["commercial_case"],row["clinical_case"], f"owner DCF/rNPV: ${row['pv_expected_owner_cashflow_usd']/1e6:,.1f}m")
     if args.csv:
         with args.csv.open("w",newline="") as f:
             writer=csv.DictWriter(f,fieldnames=list(rows[0]));writer.writeheader();writer.writerows(rows)
@@ -232,3 +237,4 @@ def main():
 
 if __name__=="__main__":
     main()
+

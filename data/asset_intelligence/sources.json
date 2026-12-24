@@ -369,6 +369,42 @@
       "url": "https://bmjopen.bmj.com/content/10/6/e038863.full",
       "type": "peer_reviewed",
       "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "nrix_jpm_2026_treatment_flow",
+      "publisher": "SEC EDGAR / Nurix",
+      "title": "January 2026 investor presentation, slide 21: CLL drug-treated incidence",
+      "published_date": "2026-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000003/jpm2026investorpresentat.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "nrix_q3_2026_10q",
+      "publisher": "SEC EDGAR / Nurix",
+      "title": "Form 10-Q for quarter ended August 31, 2026",
+      "published_date": "2026-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000049/nrix-20260831.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "ions_q3_2026_sec10q",
+      "publisher": "SEC EDGAR / Ionis",
+      "title": "Form 10-Q for quarter ended September 30, 2026",
+      "published_date": "2026-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/form10q.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "nrix_q3_2026_results",
+      "publisher": "SEC EDGAR / Nurix",
+      "title": "Fiscal third quarter 2026 financial results and corporate update",
+      "published_date": "2026-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000048/nrix-20261013xexx991.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-24"
     }
   ]
 }

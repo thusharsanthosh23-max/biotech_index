@@ -3,23 +3,23 @@
   "as_of": "2026-12-24",
   "forecast_start_year": 2027,
   "forecast_end_year": 2045,
-  "classification": "evidence_anchored_illustrative_analyst_scenarios",
+  "classification": "evidence_anchored_central_commercial_scenarios_not_confidence_bounds",
   "purpose": "Central commercial scenario range for valuation development, not empirical confidence bounds. Extreme stress and clinical failure remain separate risks.",
   "model_notes": {
-    "population": "High-risk sHTG only; FCS removed; CLL cohorts are mutually exclusive by prior exposure at entry, not a longitudinal patient-level model.",
+    "population": "High-risk sHTG only; FCS removed. CLL uses sponsor-estimated treatment initiations by line (April 2023 market data, January 2026 deck), not diagnosis incidence. Separate assumed prior-therapy filters; no additional prevalent backlog.",
     "starting_active": "Revenue-equivalent opening exposures for IONS calculated from Q3 actual and Q4 guidance-implied annualized revenue using scenario net price and assumed indication split. Not actual counts.",
     "gross_to_net": "Illustrative deductions; no claims tender or payer discount dataset.",
-    "adoption": "Annual category-start probability from currently untreated eligible population for chronic conditions; oncology market share among newly eligible flow plus finite launch backlog. Linear ramp across years; category initiation separate from competition capture.",
+    "adoption": "Chronic: annual category-start probability among untreated eligible patients; oncology: share of eligible annual treatment-line starts. Linear ramp; separate access and brand capture. No extra NRIX backlog.",
     "competition": "Scenario-specific launch date and market capture; regulatory target is not competitor approval. Existing competitor already reflected for FCS and oncology.",
     "patent": "First erosion year is a modeling assumption, not guaranteed LOE. Post-LOE annual net price and capture decay applied independently.",
     "retention": "Annual on-treatment retention proxy; exponential monthly survival; allows treatment restart in chronic population only.",
     "cll_pricing": "12 30-day treatment cycles \u00d7 2025 Jaypirca list price \u00d7 illustrative relative launch price; then gross-to-net. Not bexobrutideg actual list or net price.",
     "clinical": "No risk-adjustment; all investigational forecasts conditional on launch. Do not use as unconditional forecasts or treat them as company-attributable revenue.",
-    "scenario_range": "Central operating scenarios; shared epidemiologic base and correlated commercial variables varied in restrained ranges. Not statistically estimated or a guaranteed valuation range. Clinical failure and extreme commercial stress must be modeled separately."
+    "scenario_range": "Central operating cases; for NRIX hold launch dates, eligibility, net pricing, retention, competition and LOE common; vary only launch/mature category capture. Distinct clinical and timing stress sensitivities, not confidence bounds."
   },
   "scenarios": {
     "bear": {
-      "rationale": "Slower recovery, modestly less access and uptake, earlier erosion; launch delays conditional on success.",
+      "rationale": "IONS slower recovery; NRIX lower uptake only at central conditional clinical and launch assumptions.",
       "programs": {
         "IONS_OLEZARSEN_US_FCS": {
           "type": "prevalence",
@@ -88,9 +88,8 @@
         },
         "NRIX_BEXOBRUTIDEG_US_CLL_POST_CBTKI": {
           "type": "incidence",
-          "launch_year": 2031,
-          "incidence_eligible_fraction": 0.17,
-          "prevalence_backlog_fraction": 0.0225,
+          "launch_year": 2030,
+          "prevalence_backlog_fraction": 0,
           "backlog_release_months": 24,
           "opening_active": 0,
           "price_reference": "jaypirca_30_day_wac_x12",
@@ -98,16 +97,16 @@
           "annual_population_growth": 0,
           "annual_price_growth": 0.01,
           "ramp_years": 5,
-          "access_fraction": 0.68,
+          "access_fraction": 0.7,
           "gross_to_net": 0.2,
-          "annual_retention": 0.52,
+          "annual_retention": 0.55,
           "initial_capture": 0.12,
-          "peak_capture": 0.31,
-          "first_erosion_year": 2039,
-          "annual_price_erosion": 0.3,
-          "annual_capture_erosion": 0.2,
-          "brand_share_pre": 0.77,
-          "brand_share_post": 0.77,
+          "peak_capture": 0.28,
+          "first_erosion_year": 2041,
+          "annual_price_erosion": 0.25,
+          "annual_capture_erosion": 0.15,
+          "brand_share_pre": 0.8,
+          "brand_share_post": 0.8,
           "competitor_entry_month": null,
           "source_ids": [
             "seer_cll",
@@ -116,15 +115,18 @@
             "fda_pirtobrutinib_2025",
             "beone_ash_2026",
             "nrix_10k_2025",
-            "cll_real_world_2024"
+            "cll_real_world_2024",
+            "nrix_jpm_2026_treatment_flow"
           ],
-          "assumption_note": "Conditional successful-launch sales, with restrained illustrative variation around common CLL epidemiology. Real-world treatment sequencing research provides context, not a validated estimate of eligible annual flow. Pricing, duration, timing and share are uncertain judgment inputs. Net price is held common across central cases because no asset-specific net price data support directional differences; vary separately in sensitivities."
+          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity.",
+          "flow_reference": "treated_line",
+          "second_line_eligible_fraction": 0.4,
+          "third_plus_line_eligible_fraction": 0.35
         },
         "NRIX_BEXOBRUTIDEG_US_CLL_TRIPLE_EXPOSED": {
           "type": "incidence",
-          "launch_year": 2029,
-          "incidence_eligible_fraction": 0.0225,
-          "prevalence_backlog_fraction": 0.0055,
+          "launch_year": 2028,
+          "prevalence_backlog_fraction": 0,
           "backlog_release_months": 24,
           "opening_active": 0,
           "price_reference": "jaypirca_30_day_wac_x12",
@@ -132,16 +134,16 @@
           "annual_population_growth": 0,
           "annual_price_growth": 0.01,
           "ramp_years": 5,
-          "access_fraction": 0.68,
+          "access_fraction": 0.7,
           "gross_to_net": 0.2,
-          "annual_retention": 0.42,
-          "initial_capture": 0.15,
-          "peak_capture": 0.36,
-          "first_erosion_year": 2039,
-          "annual_price_erosion": 0.3,
-          "annual_capture_erosion": 0.2,
-          "brand_share_pre": 0.77,
-          "brand_share_post": 0.77,
+          "annual_retention": 0.45,
+          "initial_capture": 0.144,
+          "peak_capture": 0.32,
+          "first_erosion_year": 2041,
+          "annual_price_erosion": 0.25,
+          "annual_capture_erosion": 0.15,
+          "brand_share_pre": 0.8,
+          "brand_share_post": 0.8,
           "competitor_entry_month": null,
           "source_ids": [
             "seer_cll",
@@ -150,14 +152,18 @@
             "fda_pirtobrutinib_2025",
             "beone_ash_2026",
             "nrix_10k_2025",
-            "cll_real_world_2024"
+            "cll_real_world_2024",
+            "nrix_jpm_2026_treatment_flow"
           ],
-          "assumption_note": "Conditional successful-launch sales, with restrained illustrative variation around common CLL epidemiology. Real-world treatment sequencing research provides context, not a validated estimate of eligible annual flow. Pricing, duration, timing and share are uncertain judgment inputs. Net price is held common across central cases because no asset-specific net price data support directional differences; vary separately in sensitivities."
+          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity.",
+          "flow_reference": "treated_line",
+          "second_line_eligible_fraction": 0,
+          "third_plus_line_eligible_fraction": 0.075
         }
       }
     },
     "base": {
-      "rationale": "Measured recovery and moderate uptake; central assumption case.",
+      "rationale": "Central recovery and uptake; NRIX treatment-line flow anchored to sponsor estimate.",
       "programs": {
         "IONS_OLEZARSEN_US_FCS": {
           "type": "prevalence",
@@ -227,8 +233,7 @@
         "NRIX_BEXOBRUTIDEG_US_CLL_POST_CBTKI": {
           "type": "incidence",
           "launch_year": 2030,
-          "incidence_eligible_fraction": 0.18,
-          "prevalence_backlog_fraction": 0.025,
+          "prevalence_backlog_fraction": 0,
           "backlog_release_months": 24,
           "opening_active": 0,
           "price_reference": "jaypirca_30_day_wac_x12",
@@ -254,15 +259,18 @@
             "fda_pirtobrutinib_2025",
             "beone_ash_2026",
             "nrix_10k_2025",
-            "cll_real_world_2024"
+            "cll_real_world_2024",
+            "nrix_jpm_2026_treatment_flow"
           ],
-          "assumption_note": "Conditional successful-launch sales, with restrained illustrative variation around common CLL epidemiology. Real-world treatment sequencing research provides context, not a validated estimate of eligible annual flow. Pricing, duration, timing and share are uncertain judgment inputs. Net price is held common across central cases because no asset-specific net price data support directional differences; vary separately in sensitivities."
+          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity.",
+          "flow_reference": "treated_line",
+          "second_line_eligible_fraction": 0.4,
+          "third_plus_line_eligible_fraction": 0.35
         },
         "NRIX_BEXOBRUTIDEG_US_CLL_TRIPLE_EXPOSED": {
           "type": "incidence",
           "launch_year": 2028,
-          "incidence_eligible_fraction": 0.025,
-          "prevalence_backlog_fraction": 0.006,
+          "prevalence_backlog_fraction": 0,
           "backlog_release_months": 24,
           "opening_active": 0,
           "price_reference": "jaypirca_30_day_wac_x12",
@@ -288,14 +296,18 @@
             "fda_pirtobrutinib_2025",
             "beone_ash_2026",
             "nrix_10k_2025",
-            "cll_real_world_2024"
+            "cll_real_world_2024",
+            "nrix_jpm_2026_treatment_flow"
           ],
-          "assumption_note": "Conditional successful-launch sales, with restrained illustrative variation around common CLL epidemiology. Real-world treatment sequencing research provides context, not a validated estimate of eligible annual flow. Pricing, duration, timing and share are uncertain judgment inputs. Net price is held common across central cases because no asset-specific net price data support directional differences; vary separately in sensitivities."
+          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity.",
+          "flow_reference": "treated_line",
+          "second_line_eligible_fraction": 0,
+          "third_plus_line_eligible_fraction": 0.075
         }
       }
     },
     "bull": {
-      "rationale": "Faster recovery and improved access, moderate uptake upside; timely successful launch.",
+      "rationale": "IONS faster recovery; NRIX higher uptake only at central conditional clinical and launch assumptions.",
       "programs": {
         "IONS_OLEZARSEN_US_FCS": {
           "type": "prevalence",
@@ -364,9 +376,8 @@
         },
         "NRIX_BEXOBRUTIDEG_US_CLL_POST_CBTKI": {
           "type": "incidence",
-          "launch_year": 2029,
-          "incidence_eligible_fraction": 0.19,
-          "prevalence_backlog_fraction": 0.0275,
+          "launch_year": 2030,
+          "prevalence_backlog_fraction": 0,
           "backlog_release_months": 24,
           "opening_active": 0,
           "price_reference": "jaypirca_30_day_wac_x12",
@@ -374,16 +385,16 @@
           "annual_population_growth": 0,
           "annual_price_growth": 0.01,
           "ramp_years": 5,
-          "access_fraction": 0.72,
+          "access_fraction": 0.7,
           "gross_to_net": 0.2,
-          "annual_retention": 0.58,
+          "annual_retention": 0.55,
           "initial_capture": 0.18,
-          "peak_capture": 0.39,
-          "first_erosion_year": 2043,
-          "annual_price_erosion": 0.2,
-          "annual_capture_erosion": 0.12,
-          "brand_share_pre": 0.83,
-          "brand_share_post": 0.83,
+          "peak_capture": 0.42,
+          "first_erosion_year": 2041,
+          "annual_price_erosion": 0.25,
+          "annual_capture_erosion": 0.15,
+          "brand_share_pre": 0.8,
+          "brand_share_post": 0.8,
           "competitor_entry_month": null,
           "source_ids": [
             "seer_cll",
@@ -392,15 +403,18 @@
             "fda_pirtobrutinib_2025",
             "beone_ash_2026",
             "nrix_10k_2025",
-            "cll_real_world_2024"
+            "cll_real_world_2024",
+            "nrix_jpm_2026_treatment_flow"
           ],
-          "assumption_note": "Conditional successful-launch sales, with restrained illustrative variation around common CLL epidemiology. Real-world treatment sequencing research provides context, not a validated estimate of eligible annual flow. Pricing, duration, timing and share are uncertain judgment inputs. Net price is held common across central cases because no asset-specific net price data support directional differences; vary separately in sensitivities."
+          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity.",
+          "flow_reference": "treated_line",
+          "second_line_eligible_fraction": 0.4,
+          "third_plus_line_eligible_fraction": 0.35
         },
         "NRIX_BEXOBRUTIDEG_US_CLL_TRIPLE_EXPOSED": {
           "type": "incidence",
           "launch_year": 2028,
-          "incidence_eligible_fraction": 0.0275,
-          "prevalence_backlog_fraction": 0.0065,
+          "prevalence_backlog_fraction": 0,
           "backlog_release_months": 24,
           "opening_active": 0,
           "price_reference": "jaypirca_30_day_wac_x12",
@@ -408,16 +422,16 @@
           "annual_population_growth": 0,
           "annual_price_growth": 0.01,
           "ramp_years": 5,
-          "access_fraction": 0.72,
+          "access_fraction": 0.7,
           "gross_to_net": 0.2,
-          "annual_retention": 0.48,
-          "initial_capture": 0.21,
-          "peak_capture": 0.44,
-          "first_erosion_year": 2043,
-          "annual_price_erosion": 0.2,
-          "annual_capture_erosion": 0.12,
-          "brand_share_pre": 0.83,
-          "brand_share_post": 0.83,
+          "annual_retention": 0.45,
+          "initial_capture": 0.216,
+          "peak_capture": 0.48,
+          "first_erosion_year": 2041,
+          "annual_price_erosion": 0.25,
+          "annual_capture_erosion": 0.15,
+          "brand_share_pre": 0.8,
+          "brand_share_post": 0.8,
           "competitor_entry_month": null,
           "source_ids": [
             "seer_cll",
@@ -426,9 +440,13 @@
             "fda_pirtobrutinib_2025",
             "beone_ash_2026",
             "nrix_10k_2025",
-            "cll_real_world_2024"
+            "cll_real_world_2024",
+            "nrix_jpm_2026_treatment_flow"
           ],
-          "assumption_note": "Conditional successful-launch sales, with restrained illustrative variation around common CLL epidemiology. Real-world treatment sequencing research provides context, not a validated estimate of eligible annual flow. Pricing, duration, timing and share are uncertain judgment inputs. Net price is held common across central cases because no asset-specific net price data support directional differences; vary separately in sensitivities."
+          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity.",
+          "flow_reference": "treated_line",
+          "second_line_eligible_fraction": 0,
+          "third_plus_line_eligible_fraction": 0.075
         }
       }
     }
@@ -449,13 +467,14 @@
       "notes": "2027 growth multiples and 15% FCS mix are analyst judgment; no reported indication split, paid patient counts or 2027 guidance. Run-rate revenue divided by assumed net price is an exposure proxy, not actual patients."
     },
     "nrix": {
-      "method": "conditional_on_launch_commercial_scenarios_using_shared_epidemiology_and_narrower_operating_assumptions",
+      "method": "central_treatment_line_flow_anchored_to_sponsor_estimates_with_assumed_prior_exposure_filters",
       "source_ids": [
         "seer_cll",
         "lilly_wac_2025",
-        "cll_real_world_2024"
+        "cll_real_world_2024",
+        "nrix_jpm_2026_treatment_flow"
       ],
-      "notes": "Real-world cohorts support treatment sequencing concept, not absolute eligible US counts or drug-specific uptake. No observed launch calibration; model clinical failure separately."
+      "notes": "US 2L approximately 11k and 3L+ approximately 8k estimated annual treatment initiations; source is a sponsor market estimate (underlying April 2023 data), not actual eligible volume. No additional prevalent backlog to avoid duplication. Commercial cases vary uptake alone; clinical and launch timing separately."
     }
   }
 }

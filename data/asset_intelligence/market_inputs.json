@@ -154,7 +154,7 @@
             "lilly_wac_2025",
             "fda_pirtobrutinib_2025"
           ],
-          "notes": "Jaypirca 60 x 100 mg, at 200 mg daily; January 2025—not bexobrutideg pricing or net price."
+          "notes": "Jaypirca 60 x 100 mg, at 200 mg daily; January 2025\u2014not bexobrutideg pricing or net price."
         },
         {
           "field": "launch_price",
@@ -309,6 +309,36 @@
             "nrix_10k_2025"
           ],
           "notes": "Not guaranteed exclusivity."
+        },
+        {
+          "field": "us_cll_second_line_treatment_starts_approx",
+          "value": 11000,
+          "unit": "annual treatment initiations",
+          "classification": "company_estimate",
+          "source_ids": [
+            "nrix_jpm_2026_treatment_flow"
+          ],
+          "notes": "US estimated drug-treated second-line incidence; all therapies, not eligible for bexobrutideg."
+        },
+        {
+          "field": "us_cll_third_plus_line_treatment_starts_approx",
+          "value": 8000,
+          "unit": "annual treatment initiations",
+          "classification": "company_estimate",
+          "source_ids": [
+            "nrix_jpm_2026_treatment_flow"
+          ],
+          "notes": "US estimated drug-treated third-line or later incidence; all therapies, not triple-exposed subset."
+        },
+        {
+          "field": "major_markets_cll_second_plus_line_treatment_starts_approx",
+          "value": 60000,
+          "unit": "annual treatment initiations",
+          "classification": "company_estimate",
+          "source_ids": [
+            "nrix_jpm_2026_treatment_flow"
+          ],
+          "notes": "Older sponsor estimate for US, Canada, Europe, Japan, China; not a geographic royalty forecast. Source underlying April 2023 Clarivate/DRG plus sponsor extrapolations."
         }
       ],
       "notes": "Roche deal rights in asset registry; validate against filed agreement. Do not use total CLL prevalence as market; model incident and prevalent flows by line and treatment history.",

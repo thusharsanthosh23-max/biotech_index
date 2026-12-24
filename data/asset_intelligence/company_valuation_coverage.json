@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-24",
+  "classification": "equity_valuation_coverage_audit_not_price_target",
+  "companies": {
+    "IONS": {
+      "pilot_asset_id": "IONS_OLEZARSEN",
+      "balance_sheet": {
+        "as_of": "2026-09-30",
+        "cash_and_equivalents_usd": 296303000,
+        "marketable_securities_usd": 1587604000,
+        "debt_principal_usd": 1345000000,
+        "royalty_sale_liability_book_usd": 566028000,
+        "basic_shares": 166410425,
+        "prefunded_warrants": 0,
+        "source_ids": [
+          "ions_q3_2026_sec10q"
+        ],
+        "notes": "Debt at principal (2028 $575M and 2030 $770M). Royalty obligation is separate; subtract cash payments in royalty DCF or account for obligation in equity bridge, not both. Convertible debt vs conversion dilution must be reconciled. Historical snapshot, not Dec 31 balance."
+      },
+      "observations": {
+        "reported_q3_commercial_revenue_usd": 136205000,
+        "reported_q3_tryngolza_usd": 9329000,
+        "reported_q3_dawnzera_usd": 36773000,
+        "reported_q3_zanvastro_usd": 2194000,
+        "reported_q3_spinraza_royalties_usd": 69393000,
+        "reported_q3_wainua_royalties_usd": 6847000,
+        "source_ids": [
+          "ions_q3_2026_sec10q"
+        ]
+      },
+      "required_components": [
+        {
+          "id": "dawnzera",
+          "name": "DAWNZERA",
+          "priority": 1,
+          "status": "unvalued",
+          "value_usd": null,
+          "notes": "Approved product; model launch sales and margins.",
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_q3_2026"
+          ]
+        },
+        {
+          "id": "spinraza",
+          "name": "SPINRAZA retained royalties",
+          "priority": 1,
+          "status": "unvalued",
+          "value_usd": null,
+          "notes": "Model contractual royalty cash flows net of Royalty Pharma rights; avoid double count.",
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_q3_2026"
+          ]
+        },
+        {
+          "id": "wainua",
+          "name": "WAINUA and partnered royalty economics",
+          "priority": 1,
+          "status": "unvalued",
+          "value_usd": null,
+          "notes": "Approved indication and joint economics; ATTR-CM trial missed primary endpoint, separate uncertain upside.",
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_q3_2026"
+          ]
+        },
+        {
+          "id": "other_approved",
+          "name": "ZANVASTRO, HIBSAGO and other commercial assets",
+          "priority": 2,
+          "status": "unvalued",
+          "value_usd": null,
+          "notes": "Model approved products and retained royalties.",
+          "source_ids": [
+            "ions_q3_2026"
+          ]
+        },
+        {
+          "id": "pipeline",
+          "name": "Late-stage and earlier pipeline",
+          "priority": 2,
+          "status": "unvalued",
+          "value_usd": null,
+          "notes": "Obudanersen, sefaxersen, ulefnersen, salanersen, sapablursen, ION775, others; assess failed/uncertain studies separately.",
+          "source_ids": [
+            "ions_q3_2026"
+          ]
+        },
+        {
+          "id": "other_contracts",
+          "name": "Remaining milestones and collaboration costs",
+          "priority": 2,
+          "status": "unvalued",
+          "value_usd": null,
+          "notes": "Timing, eligibility, net partner economics and shared costs.",
+          "source_ids": [
+            "ions_q3_2026_sec10q",
+            "ions_q3_2026"
+          ]
+        },
+        {
+          "id": "corporate",
+          "name": "Central expenses, net cash roll-forward, tax, conversion and dilution",
+          "priority": 1,
+          "status": "unvalued",
+          "value_usd": null,
+          "notes": "Reconcile operating costs not included in asset models and valuation-date equity bridge.",
+          "source_ids": [
+            "ions_q3_2026_sec10q"
+          ]
+        }
+      ]
+    },
+    "NRIX": {
+      "pilot_asset_id": "NRIX_BEXOBRUTIDEG",
+      "balance_sheet": {
+        "as_of": "2026-08-31",
+        "cash_and_equivalents_usd": 720242000,
+        "marketable_securities_usd": 342845000,
+        "debt_principal_usd": 0,
+        "royalty_sale_liability_book_usd": 0,
+        "basic_shares": 109200394,
+        "prefunded_warrants": 2869440,
+        "source_ids": [
+          "nrix_q3_2026_10q"
+        ],
+        "notes": "Marketable securities include current $328.013M and noncurrent $14.832M; no interest-bearing debt listed in balance sheet. Lease and deferred collaboration funding obligations not netted here. $700M Roche upfront already in cash. Options and RSUs not included in basic plus prefunded share proxy."
+      },
+      "observations": {
+        "reported_quarter_rd_expense_usd": 79300000,
+        "reported_quarter_ga_expense_usd": 34400000,
+        "reported_quarter_roche_license_revenue_usd": 653200000,
+        "source_ids": [
+          "nrix_q3_2026_results"
+        ]
+      },
+      "required_components": [
+        {
+          "id": "ex_us_cll",
+          "name": "Ex-US CLL royalty cash flows",
+          "priority": 1,
+          "status": "unvalued",
+          "value_usd": null,
+          "notes": "Geographic treatment starts, prior-therapy mix, net prices, launch timing and royalty tiers needed; no blanket US revenue multiplier.",
+          "source_ids": [
+            "nrix_q3_2026_results",
+            "nrix_roche_8k",
+            "nrix_jpm_2026_treatment_flow"
+          ]
+        },
+        {
+          "id": "roche_milestones",
+          "name": "Remaining Roche milestones",
+          "priority": 1,
+          "status": "unvalued",
+          "value_usd": null,
+          "notes": "Up to $1.6B across development, regulatory and sales events; precise schedule and allocations undisclosed. Do not add full cap.",
+          "source_ids": [
+            "nrix_q3_2026_results",
+            "nrix_roche_8k"
+          ]
+        },
+        {
+          "id": "cll_expansion",
+          "name": "Frontline/combination CLL and other malignancies",
+          "priority": 2,
+          "status": "unvalued",
+          "value_usd": null,
+          "notes": "Early clinical programs require distinct eligible cohorts, clinical PoS and development costs.",
+          "source_ids": [
+            "nrix_q3_2026_results",
+            "nrix_ash_deck_2026"
+          ]
+        },
+        {
+          "id": "immunology",
+          "name": "Bexobrutideg immunology/neurology",
+          "priority": 2,
+          "status": "unvalued",
+          "value_usd": null,
+          "notes": "MS and CSU plans, clinical/market/rights modeling needed.",
+          "source_ids": [
+            "nrix_q3_2026_results"
+          ]
+        },
+        {
+          "id": "nx1607",
+          "name": "Wholly owned NX-1607",
+          "priority": 2,
+          "status": "unvalued",
+          "value_usd": null,
+          "notes": "Phase 1b expansions and early combination work; no validated commercial forecast.",
+          "source_ids": [
+            "nrix_q3_2026_results"
+          ]
+        },
+        {
+          "id": "other_partners",
+          "name": "Sanofi STAT6, Gilead IRAK4, Pfizer and other contracts",
+          "priority": 2,
+          "status": "unvalued",
+          "value_usd": null,
+          "notes": "Model only attributable economics, including optional participation and associated costs.",
+          "source_ids": [
+            "nrix_q3_2026_results",
+            "nrix_q3_2026_10q"
+          ]
+        },
+        {
+          "id": "corporate",
+          "name": "Central expenses, dilution and cash roll-forward",
+          "priority": 1,
+          "status": "unvalued",
+          "value_usd": null,
+          "notes": "Reconcile funding obligations, continuing corporate burn, options/RSUs and financing; avoid double-counting upfront.",
+          "source_ids": [
+            "nrix_q3_2026_10q",
+            "nrix_q3_2026_results"
+          ]
+        }
+      ]
+    }
+  }
+}
