@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-24",
+  "classification": "illustrative_evidence_anchored_clinical_judgment_not_calibrated_prediction",
+  "case_labels": [
+    "low",
+    "base",
+    "high"
+  ],
+  "historical_reference": {
+    "population": "hematologic oncology",
+    "period": "2011\u20132020",
+    "source_ids": [
+      "bio_2021"
+    ]
+  },
+  "programs": {
+    "IONS_OLEZARSEN_US_FCS": {
+      "pathway": "approved",
+      "source_ids": [
+        "fda_olezarsen_2026"
+      ],
+      "evidence_ids": [
+        "balance"
+      ],
+      "gates": [],
+      "notes": "Already approved for modeled US indication. 100% regulatory status is not commercial certainty or a guarantee against withdrawal."
+    },
+    "IONS_OLEZARSEN_US_SHTG": {
+      "pathway": "approved",
+      "source_ids": [
+        "fda_olezarsen_2026"
+      ],
+      "evidence_ids": [
+        "core"
+      ],
+      "gates": [],
+      "notes": "Already approved for modeled US indication. Competition and launch performance handled in commercial model."
+    },
+    "NRIX_BEXOBRUTIDEG_US_CLL_POST_CBTKI": {
+      "pathway": "traditional",
+      "source_ids": [
+        "bio_2021",
+        "nrix_phase3_start_2026",
+        "nrix_ash_deck_2026",
+        "nrix_ash_2026",
+        "fda_pirtobrutinib_2025"
+      ],
+      "evidence_ids": [
+        "bex_ash",
+        "bex_ash_safety",
+        "daybreak_306_design",
+        "jaypirca_bruin321"
+      ],
+      "gates": [
+        {
+          "gate": "phase3_to_submission",
+          "probabilities": {
+            "low": 0.45,
+            "base": 0.6,
+            "high": 0.72
+          },
+          "rationale": "Base historical hematologic oncology transition. Strong early activity but mixed population, nonrandomized data, active comparator, dual endpoints and safety uncertainty; no unsupported net uplift. Low/high are subjective.",
+          "historical_base_metric": "phase3_to_submission"
+        },
+        {
+          "gate": "submission_to_approval",
+          "probabilities": {
+            "low": 0.82,
+            "base": 0.9,
+            "high": 0.94
+          },
+          "rationale": "Base historical conditional regulatory success rate; uncertainty about benefit-risk, label and manufacturing. Low/high judgment.",
+          "historical_base_metric": "submission_to_approval"
+        }
+      ],
+      "notes": "No direct randomized comparative efficacy results. Clinical gates are conditional and multiplied; do not multiply ORR or statistical power into PoS."
+    },
+    "NRIX_BEXOBRUTIDEG_US_CLL_TRIPLE_EXPOSED": {
+      "pathway": "accelerated",
+      "source_ids": [
+        "nrix_ash_2026",
+        "nrix_ash_deck_2026",
+        "nrix_10k_2025",
+        "fda_project_confirm",
+        "bio_2021"
+      ],
+      "evidence_ids": [
+        "bex_ash",
+        "bex_ash_safety",
+        "daybreak_201_design"
+      ],
+      "gates": [
+        {
+          "gate": "pivotal_evidence_to_submission",
+          "probabilities": {
+            "low": 0.4,
+            "base": 0.6,
+            "high": 0.75
+          },
+          "rationale": "Judgment for a pivotal Phase 2 route (not conventional Phase 2-to-3). Unmet need and observed response signal offset by only 12 matching early patients, durability and safety uncertainty."
+        },
+        {
+          "gate": "submission_to_accelerated_approval",
+          "probabilities": {
+            "low": 0.45,
+            "base": 0.65,
+            "high": 0.8
+          },
+          "rationale": "Judgment conditional on submission; magnitude/duration of response, safety, alternatives, and FDA requirements unknown. No measured accelerated-approval-specific prior available."
+        },
+        {
+          "gate": "confirmatory_durable_approval",
+          "probabilities": {
+            "low": 0.7,
+            "base": 0.85,
+            "high": 0.95
+          },
+          "rationale": "Judgment conditional on initial accelerated approval; failure or withdrawal risk exists; not an estimate of an actual confirmatory trial outcome."
+        }
+      ],
+      "confirmatory_review_lag_years": 4,
+      "notes": "Illustrative accelerated-approval pathway, no guarantee of regulatory agreement. Four-year post-launch review lag is a modeling convention, not a disclosed FDA deadline. Phase 3 may support confirmation but inter-program dependence is unknown."
+    }
+  },
+  "statistical_sensitivity": {
+    "phase3": {
+      "planned_enrollment_approx": 620,
+      "hypothetical_pfs_events": [
+        200,
+        300,
+        400
+      ],
+      "hypothetical_hazard_ratios": [
+        0.65,
+        0.75,
+        0.85
+      ],
+      "two_sided_alpha": 0.05,
+      "allocation_fraction": 0.5,
+      "notes": "Schoenfeld proportional-hazards approximation for PFS only. No disclosed event count or multiplicity-adjusted alpha; not joint PFS/ORR trial power or probability of approval."
+    },
+    "phase2": {
+      "hypothetical_evaluable_n": 100,
+      "hypothetical_null_orrs": [
+        0.3,
+        0.4
+      ],
+      "hypothetical_true_orrs": [
+        0.45,
+        0.58,
+        0.7
+      ],
+      "one_sided_alpha": 0.025,
+      "notes": "Exact binomial test sensitivity, no verified protocol null, alpha, or evaluable n. True ORRs hypothetical; 0.58 near observed 7/12, not a reliable forecast."
+    }
+  }
+}

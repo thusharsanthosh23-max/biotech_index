@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "notes": "Research snapshot; observations are not head-to-head comparisons. Historical success rates are population-level priors, not asset predictions.",
   "records": [
     {
@@ -301,19 +301,92 @@
         "beone_ash_2026"
       ],
       "caveats": "Do not rank ORR across trials; subgroup denominators and follow-up require full abstract."
+    },
+    {
+      "record_id": "daybreak_306_design",
+      "program_ids": [
+        "NRIX_BEXOBRUTIDEG_US_CLL_POST_CBTKI"
+      ],
+      "trial": "DAYBreak CLL-306",
+      "trial_id": "NCT07516093",
+      "design": "Randomized 1:1 active-controlled superiority; pirtobrutinib comparator; dual primary ORR and PFS by independent review, according to sponsor",
+      "n_planned_approx": 620,
+      "source_ids": [
+        "nrix_phase3_start_2026",
+        "nrix_ash_deck_2026"
+      ],
+      "caveats": "Final design subject to regulatory feedback in sponsor deck. Event target, alpha allocation, joint endpoint success rule, effect-size assumptions and complete SAP not disclosed in reviewed sources."
+    },
+    {
+      "record_id": "daybreak_201_design",
+      "program_ids": [
+        "NRIX_BEXOBRUTIDEG_US_CLL_TRIPLE_EXPOSED"
+      ],
+      "trial": "DAYBreak CLL-201",
+      "trial_id": "NCT07221500",
+      "design": "Pivotal single-arm Phase 2 in triple-exposed CLL/SLL; ORR primary endpoint; accelerated approval strategy",
+      "n_planned_approx": 100,
+      "source_ids": [
+        "nrix_ash_deck_2026",
+        "nrix_10k_2025",
+        "fda_project_confirm"
+      ],
+      "caveats": "No verified protocol-level null response rate, multiplicity, required duration, final analysis set or FDA agreement. Accelerated approval and confirmatory benefit are separate gates."
+    },
+    {
+      "record_id": "bex_ash_safety",
+      "program_ids": [
+        "NRIX_BEXOBRUTIDEG_US_CLL_POST_CBTKI",
+        "NRIX_BEXOBRUTIDEG_US_CLL_TRIPLE_EXPOSED"
+      ],
+      "trial": "NX-5948-301",
+      "trial_id": "NCT05131022",
+      "design": "Phase 1a/1b 600 mg daily safety cohort",
+      "n_evaluable": 82,
+      "observations": [
+        {
+          "endpoint": "grade >=3 treatment-emergent adverse events",
+          "value": 56.1,
+          "unit": "percent"
+        },
+        {
+          "endpoint": "grade >=3 treatment-related adverse events",
+          "value": 30.5,
+          "unit": "percent"
+        },
+        {
+          "endpoint": "discontinuation due to treatment-emergent adverse event",
+          "value": 12.2,
+          "unit": "percent"
+        },
+        {
+          "endpoint": "grade >=3 neutropenia",
+          "value": 24.4,
+          "unit": "percent"
+        }
+      ],
+      "source_ids": [
+        "nrix_ash_2026"
+      ],
+      "caveats": "Single-arm company-reported safety; no valid cross-trial relative toxicity estimate."
     }
   ],
   "historical_pos": [
     {
       "population": "hematologic oncology",
-      "period": "2011–2020",
+      "period": "2011\u20132020",
       "phase2_to_phase3": 0.278,
       "phase3_to_submission": 0.6,
       "submission_to_approval": 0.9,
       "source_ids": [
         "bio_2021"
       ],
-      "caveats": "For CLL-306 broad historical approval prior = 54%; not calibrated to asset evidence. CLL-201 accelerated approval path differs; no simple Phase 2→3 prior applied. Need explicit regulatory pathway and confirmatory risk."
+      "caveats": "For CLL-306 broad historical approval prior = 54%; not calibrated to asset evidence. CLL-201 accelerated approval path differs; no simple Phase 2\u21923 prior applied. Need explicit regulatory pathway and confirmatory risk.",
+      "phase_transition_sample_sizes": {
+        "phase2_to_phase3": 449,
+        "phase3_to_submission": 120,
+        "submission_to_approval": 100
+      }
     }
   ]
 }

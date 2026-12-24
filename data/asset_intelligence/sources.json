@@ -315,6 +315,33 @@
       "url": "https://www.tandfonline.com/doi/full/10.1080/10428194.2024.2331631",
       "type": "peer_reviewed_observational",
       "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "nrix_ash_deck_2026",
+      "publisher": "SEC EDGAR / Nurix",
+      "title": "December 2026 ASH investor presentation, slides 25\u201326",
+      "published_date": "2026-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000061/ashinvestordeckfinalrevi.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "nrix_phase3_start_2026",
+      "publisher": "Nurix",
+      "title": "First patient enrolled in registrational Phase 3 DAYBreak CLL-306",
+      "published_date": "2026-08-04",
+      "url": "https://nurixtx.gcs-web.com/news-releases/news-release-details/nurix-therapeutics-announces-first-patient-enrolled",
+      "type": "company_release",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "fda_project_confirm",
+      "publisher": "FDA",
+      "title": "Project Confirm: oncology accelerated approval and confirmatory evidence",
+      "published_date": "2026",
+      "url": "https://www.fda.gov/about-fda/oncology-center-excellence/project-confirm",
+      "type": "regulator",
+      "accessed_date": "2026-12-24"
     }
   ]
 }
