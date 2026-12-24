@@ -265,7 +265,7 @@
     {
       "source_id": "bio_2021",
       "publisher": "BIO / QLS / Informa",
-      "title": "Clinical Development Success Rates 2011–2020",
+      "title": "Clinical Development Success Rates 2011\u20132020",
       "published_date": "2021-02",
       "url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf",
       "type": "industry_historical",
@@ -306,6 +306,15 @@
       "url": "https://seekingalpha.com/article/4975139-ionis-pharmaceuticals-the-price-already-bakes-in-tryngolzas-rebuild",
       "type": "user_supplied_secondary_unverified",
       "accessed_date": null
+    },
+    {
+      "source_id": "cll_real_world_2024",
+      "publisher": "Leukemia & Lymphoma",
+      "title": "Real-world patterns and sequences of targeted therapy use in chronic lymphocytic leukemia and small lymphocytic lymphoma in the United States: a longitudinal study",
+      "published_date": "2024",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/10428194.2024.2331631",
+      "type": "peer_reviewed_observational",
+      "accessed_date": "2026-12-24"
     }
   ]
 }
