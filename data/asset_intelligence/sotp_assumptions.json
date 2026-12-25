@@ -2,7 +2,7 @@
   "schema_version": 1,
   "units": "USD millions except shares (millions), rates and calendar years",
   "as_of": "2026-12-24",
-  "classification": "evidence-audited provisional SOTP; not publication-ready",
+  "classification": "10-year evidence-calibrated, financing-aware SOTP; conditional estimate, not published fair value",
   "commercial_peak_multipliers": {
     "bear": 0.8,
     "base": 1,
@@ -19,9 +19,7 @@
       "residual_platform_cost_m": {
         "2030": 720,
         "2035": 350,
-        "2040": 150,
-        "2045": 40,
-        "2060": 0
+        "2036": 310
       },
       "balance_note": "Cash estimate $1.65bn within company guidance >$1.6bn. Existing awards use 2025 10-K counts (stale) rather than unverified 6m proxy; cash/stock settlement of notes is conditional.",
       "source_ids": [
@@ -56,7 +54,7 @@
           "initial_revenue_m": 175,
           "peak_year": 2033,
           "peak_revenue_m": 500,
-          "erosion_start": 2039,
+          "erosion_start": 2036,
           "annual_erosion": 0.28,
           "owner_margin": 0.62,
           "approval_pos": 1,
@@ -65,9 +63,10 @@
           "ex_us_peak_sales_m": 0,
           "source_ids": [
             "ions_q3_2026_sec10q",
-            "ions_2026_deck"
+            "ions_2026_deck",
+            "ions_10k_2025"
           ],
-          "assumption_note": "7000 US patients, reported 75% prophylaxis use; 85% age eligible, dosing mix, net realization and commercial penetration are assumptions. Bottom-up implied revenue checked against 2026 $110\u2013120m guidance and independent $509m peak estimate.",
+          "assumption_note": "7000 US patients, reported 75% prophylaxis use; 85% age eligible, dosing mix, net realization and commercial penetration are assumptions. Bottom-up implied revenue checked against 2026 $110–120m guidance and independent $509m peak estimate. 2025 10-K protection anchor 2035; first erosion assumed after the earlier of existing competitive erosion or this anchor, no guaranteed loss-of-exclusivity date.",
           "patient_calibration": {
             "us_prevalence": 7000,
             "prophylaxis_fraction": 0.75,
@@ -84,7 +83,8 @@
               "dawnzera_market_medcity",
               "ions_q3_2026"
             ]
-          }
+          },
+          "protected_through": 2035
         },
         {
           "id": "dawnzera_exus",
@@ -94,7 +94,7 @@
           "initial_revenue_m": 3,
           "peak_year": 2034,
           "peak_revenue_m": 30,
-          "erosion_start": 2039,
+          "erosion_start": 2036,
           "annual_erosion": 0.28,
           "owner_margin": 0.95,
           "approval_pos": 1,
@@ -103,9 +103,11 @@
           "ex_us_peak_sales_m": 0,
           "source_ids": [
             "ions_q3_2026_sec10q",
-            "ions_2026_deck"
+            "ions_2026_deck",
+            "ions_10k_2025"
           ],
-          "assumption_note": "Owner royalty proxy, undisclosed effective economics; no duplicate US sales."
+          "assumption_note": "Owner royalty proxy, undisclosed effective economics; no duplicate US sales. 2025 10-K protection anchor 2035; first erosion assumed after the earlier of existing competitive erosion or this anchor, no guaranteed loss-of-exclusivity date.",
+          "protected_through": 2035
         },
         {
           "id": "zanvastro",
@@ -115,7 +117,7 @@
           "initial_revenue_m": 25,
           "peak_year": 2033,
           "peak_revenue_m": 90,
-          "erosion_start": 2039,
+          "erosion_start": 2042,
           "annual_erosion": 0.28,
           "owner_margin": 0.58,
           "approval_pos": 1,
@@ -124,9 +126,11 @@
           "ex_us_peak_sales_m": 0,
           "source_ids": [
             "ions_q3_2026_sec10q",
-            "ions_2026_deck"
+            "ions_2026_deck",
+            "ions_10k_2025"
           ],
-          "assumption_note": "Q3 launch revenue $2.194m; sponsor >$100m potential, analyst curve."
+          "assumption_note": "Q3 launch revenue $2.194m; sponsor >$100m potential, analyst curve. 2025 10-K protection anchor 2041; first erosion assumed after the earlier of existing competitive erosion or this anchor, no guaranteed loss-of-exclusivity date.",
+          "protected_through": 2041
         },
         {
           "id": "zanvastro_exus",
@@ -136,7 +140,7 @@
           "initial_revenue_m": 1,
           "peak_year": 2035,
           "peak_revenue_m": 10,
-          "erosion_start": 2040,
+          "erosion_start": 2041,
           "annual_erosion": 0.28,
           "owner_margin": 0.95,
           "approval_pos": 0.75,
@@ -145,9 +149,11 @@
           "ex_us_peak_sales_m": 0,
           "source_ids": [
             "ions_q3_2026_sec10q",
-            "ions_2026_deck"
+            "ions_2026_deck",
+            "ions_10k_2025"
           ],
-          "assumption_note": "Illustrative conditional retained royalty; no upfront revenue counted."
+          "assumption_note": "Illustrative conditional retained royalty; no upfront revenue counted. 2025 10-K protection anchor 2040; first erosion assumed after the earlier of existing competitive erosion or this anchor, no guaranteed loss-of-exclusivity date.",
+          "protected_through": 2040
         },
         {
           "id": "wainua",
@@ -157,7 +163,7 @@
           "initial_revenue_m": 36,
           "peak_year": 2034,
           "peak_revenue_m": 140,
-          "erosion_start": 2040,
+          "erosion_start": 2035,
           "annual_erosion": 0.28,
           "owner_margin": 0.95,
           "approval_pos": 1,
@@ -166,9 +172,11 @@
           "ex_us_peak_sales_m": 0,
           "source_ids": [
             "ions_q3_2026_sec10q",
-            "ions_2026_deck"
+            "ions_2026_deck",
+            "ions_10k_2025"
           ],
-          "assumption_note": "Q3 royalty $6.847m; post-August cost-sharing change; excludes failed ATTR-CM trial."
+          "assumption_note": "Q3 royalty $6.847m; post-August cost-sharing change; excludes failed ATTR-CM trial. 2025 10-K protection anchor 2034; first erosion assumed after the earlier of existing competitive erosion or this anchor, no guaranteed loss-of-exclusivity date.",
+          "protected_through": 2034
         },
         {
           "id": "hibsago",
@@ -176,9 +184,9 @@
           "basis": "royalty",
           "launch_year": 2027,
           "initial_revenue_m": 20,
-          "peak_year": 2034,
-          "peak_revenue_m": 200,
-          "erosion_start": 2040,
+          "peak_year": 2032,
+          "peak_revenue_m": 123.51428571428572,
+          "erosion_start": 2033,
           "annual_erosion": 0.28,
           "owner_margin": 0.95,
           "approval_pos": 1,
@@ -187,18 +195,20 @@
           "ex_us_peak_sales_m": 0,
           "source_ids": [
             "ions_q3_2026_sec10q",
-            "ions_2026_deck"
+            "ions_2026_deck",
+            "ions_10k_2025"
           ],
-          "assumption_note": "Disclosed 10\u201312% royalties exclude China/HK/Macau. Assumed eligible partner sales $1.5bn peak, 11% mid-tier => $165m owner royalty; independent secondary BMO estimate ~$163m not confirmed peak/year.",
+          "assumption_note": "Disclosed 10–12% royalties exclude China/HK/Macau; 11% midpoint assumed. Prior $1.5bn partner peak assumption would imply $165m owner royalty, but the original ramp reaches only $1.123bn before assumed erosion following the 2032 protection anchor ($123.5m owner royalty). No guaranteed loss-of-exclusivity date. Secondary BMO royalty estimate ~$163m is not independently confirmed as a peak.",
           "royalty_calibration": {
             "partner_initial_sales_m": 180,
-            "partner_peak_sales_m": 1500,
+            "partner_peak_sales_m": 1122.857142857143,
             "royalty_rate": 0.11,
             "source_ids": [
               "hibsago_approval_8k",
               "hibsago_bmo_biospace"
             ]
-          }
+          },
+          "protected_through": 2032
         },
         {
           "id": "legacy",
@@ -217,9 +227,11 @@
           "ex_us_peak_sales_m": 0,
           "source_ids": [
             "ions_q3_2026_sec10q",
-            "ions_2026_deck"
+            "ions_2026_deck",
+            "ions_10k_2025"
           ],
-          "assumption_note": "Q3 other royalties $4.4m; conservative legacy runoff."
+          "assumption_note": "Q3 other royalties $4.4m; conservative legacy runoff. 2025 10-K protection anchor 2035; first erosion assumed after the earlier of existing competitive erosion or this anchor, no guaranteed loss-of-exclusivity date.",
+          "protected_through": 2035
         },
         {
           "id": "obudanersen",
@@ -229,7 +241,7 @@
           "initial_revenue_m": 45,
           "peak_year": 2036,
           "peak_revenue_m": 650,
-          "erosion_start": 2043,
+          "erosion_start": 2041,
           "annual_erosion": 0.28,
           "owner_margin": 0.62,
           "approval_pos": 0.54,
@@ -238,9 +250,11 @@
           "ex_us_peak_sales_m": 0,
           "source_ids": [
             "ions_q3_2026_sec10q",
-            "ions_2026_deck"
+            "ions_2026_deck",
+            "ions_10k_2025"
           ],
-          "assumption_note": "Phase 3; sponsor >$1bn conditional opportunity; analyst peak, probability, costs and timing."
+          "assumption_note": "Phase 3; sponsor >$1bn conditional opportunity; analyst peak, probability, costs and timing. 2025 10-K protection anchor 2040; first erosion assumed after the earlier of existing competitive erosion or this anchor, no guaranteed loss-of-exclusivity date.",
+          "protected_through": 2040
         },
         {
           "id": "sefaxersen",
@@ -250,7 +264,7 @@
           "initial_revenue_m": 10,
           "peak_year": 2035,
           "peak_revenue_m": 110,
-          "erosion_start": 2042,
+          "erosion_start": 2036,
           "annual_erosion": 0.28,
           "owner_margin": 0.95,
           "approval_pos": 0.75,
@@ -259,9 +273,11 @@
           "ex_us_peak_sales_m": 0,
           "source_ids": [
             "ions_q3_2026_sec10q",
-            "ions_2026_deck"
+            "ions_2026_deck",
+            "ions_10k_2025"
           ],
-          "assumption_note": "Positive late-stage data; Roche economics; owner royalty below earlier sponsor target."
+          "assumption_note": "Positive late-stage data; Roche economics; owner royalty below earlier sponsor target. 2025 10-K protection anchor 2035; first erosion assumed after the earlier of existing competitive erosion or this anchor, no guaranteed loss-of-exclusivity date.",
+          "protected_through": 2035
         },
         {
           "id": "ulefnersen",
@@ -271,7 +287,7 @@
           "initial_revenue_m": 3,
           "peak_year": 2035,
           "peak_revenue_m": 30,
-          "erosion_start": 2042,
+          "erosion_start": 2041,
           "annual_erosion": 0.28,
           "owner_margin": 0.95,
           "approval_pos": 0.7,
@@ -280,9 +296,11 @@
           "ex_us_peak_sales_m": 0,
           "source_ids": [
             "ions_q3_2026_sec10q",
-            "ions_2026_deck"
+            "ions_2026_deck",
+            "ions_10k_2025"
           ],
-          "assumption_note": "Partnered; small population, owner royalty proxy."
+          "assumption_note": "Partnered; small population, owner royalty proxy. 2025 10-K protection anchor 2040; first erosion assumed after the earlier of existing competitive erosion or this anchor, no guaranteed loss-of-exclusivity date.",
+          "protected_through": 2040
         },
         {
           "id": "salanersen",
@@ -509,6 +527,20 @@
           "coupon": 0,
           "conversion_price": 98.1
         }
+      ],
+      "funding_policy": {
+        "minimum_cash_buffer_m": 150,
+        "issuance_fee_fraction": 0.05,
+        "discount_to_intrinsic": 0.15,
+        "note": "Illustrative equity-financing stress; liquidity buffer not company target. No market-price anchoring; raises occur at scenario-derived future pre-money valuation less discount. Does not predict actual financing."
+      },
+      "residual_protection": {
+        "IONS_OLEZARSEN_US_FCS": 2034,
+        "IONS_OLEZARSEN_US_SHTG": 2034,
+        "spinraza": 2030
+      },
+      "residual_protection_source_ids": [
+        "ions_10k_2025"
       ]
     },
     "NRIX": {
@@ -521,9 +553,7 @@
       "residual_platform_cost_m": {
         "2030": 195,
         "2035": 110,
-        "2040": 45,
-        "2045": 15,
-        "2060": 0
+        "2036": 97
       },
       "balance_note": "Cash estimate $970m extrapolated from August cash plus normalized burn; actual awards use August 10-Q. Outstanding prefunded warrants included; Roche upfront not added again.",
       "source_ids": [
@@ -562,9 +592,27 @@
           "source_ids": [
             "nrix_q3_2026_10q",
             "nrix_q3_2026_results",
-            "nrix_ash_deck_2026"
+            "nrix_ash_deck_2026",
+            "nrix_10k_2025"
           ],
-          "assumption_note": "Early combination data; incremental first-line cohort, no overlap with pilot post-cBTKi. 40% global development share."
+          "assumption_note": "First-line annual starts from sponsor treatment flow, conditional fixed-duration treatment, eligible/access, capture, net pricing and patient-years estimated. Early-stage 12% approval PoS unchanged. Separately test early-line combination clinical risk; not full global CLL.",
+          "protected_through": 2039,
+          "combo_calibration": {
+            "us_line_starts": 19000,
+            "ex_us_line_starts": 42000,
+            "eligible_access_fraction": 0.75,
+            "peak_capture": 0.23,
+            "initial_capture": 0.02,
+            "net_price_usd": 170000,
+            "patient_years_per_start": 0.85,
+            "ex_us_price_ratio": 0.45,
+            "ex_us_access_ratio": 0.75,
+            "source_ids": [
+              "nrix_jpm_2026_treatment_flow",
+              "lilly_wac_2025",
+              "roche_oncology_dec2026"
+            ]
+          }
         },
         {
           "id": "other_bcell",
@@ -583,9 +631,11 @@
           "ex_us_peak_sales_m": 160,
           "source_ids": [
             "nrix_q3_2026_10q",
-            "nrix_q3_2026_results"
+            "nrix_q3_2026_results",
+            "nrix_10k_2025"
           ],
-          "assumption_note": "Disjoint malignancies; illustrative sales and low early-stage probability."
+          "assumption_note": "Disjoint malignancies; illustrative sales and low early-stage probability.",
+          "protected_through": 2039
         },
         {
           "id": "ms",
@@ -604,9 +654,11 @@
           "ex_us_peak_sales_m": 450,
           "source_ids": [
             "nrix_q3_2026_10q",
-            "nrix_q3_2026_results"
+            "nrix_q3_2026_results",
+            "nrix_10k_2025"
           ],
-          "assumption_note": "Early planned indication; conditional market proxy only."
+          "assumption_note": "Early planned indication; conditional market proxy only.",
+          "protected_through": 2039
         },
         {
           "id": "csu",
@@ -625,9 +677,11 @@
           "ex_us_peak_sales_m": 250,
           "source_ids": [
             "nrix_q3_2026_10q",
-            "nrix_q3_2026_results"
+            "nrix_q3_2026_results",
+            "nrix_10k_2025"
           ],
-          "assumption_note": "Early planned indication; conditional market proxy only."
+          "assumption_note": "Early planned indication; conditional market proxy only.",
+          "protected_through": 2039
         },
         {
           "id": "nx1607",
@@ -646,9 +700,11 @@
           "ex_us_peak_sales_m": 0,
           "source_ids": [
             "nrix_q3_2026_10q",
-            "nrix_q3_2026_results"
+            "nrix_q3_2026_results",
+            "nrix_10k_2025"
           ],
-          "assumption_note": "Early oncology; illustrative ceiling, PoS and remaining cost."
+          "assumption_note": "Early oncology; illustrative ceiling, PoS and remaining cost.",
+          "protected_through": 2040
         },
         {
           "id": "stat6",
@@ -669,6 +725,46 @@
             "nrix_sanofi_2026"
           ],
           "assumption_note": "Conditional rights reversion following termination notice; no future Sanofi STAT6 milestones."
+        },
+        {
+          "id": "btki_naive_relapsed_combo",
+          "name": "Bexobrutideg BTKi-naive relapsed CLL combination",
+          "basis": "partner",
+          "launch_year": 2033,
+          "initial_revenue_m": 15,
+          "peak_year": 2039,
+          "peak_revenue_m": 300,
+          "erosion_start": 2047,
+          "annual_erosion": 0.28,
+          "owner_margin": 0.6,
+          "approval_pos": 0.15,
+          "development_budget_m": 100,
+          "remaining_stage_reach": 0.4,
+          "ex_us_peak_sales_m": 220,
+          "source_ids": [
+            "nrix_q3_2026_10q",
+            "nrix_q3_2026_results",
+            "nrix_ash_deck_2026",
+            "nrix_10k_2025"
+          ],
+          "assumption_note": "Disjoint 2L+ cohort: 19k annual US starts less 7,200 post-cBTKi and 600 triple-exposed. Ex-US 41k less same exposure proportion. 15% early-stage approval PoS and fixed-duration economics are judgment; distinct from first-line and prior-BTK cohorts.",
+          "protected_through": 2039,
+          "combo_calibration": {
+            "us_line_starts": 11200,
+            "ex_us_line_starts": 24168.42105263158,
+            "eligible_access_fraction": 0.75,
+            "peak_capture": 0.25,
+            "initial_capture": 0.02,
+            "net_price_usd": 170000,
+            "patient_years_per_start": 0.85,
+            "ex_us_price_ratio": 0.45,
+            "ex_us_access_ratio": 0.75,
+            "source_ids": [
+              "nrix_jpm_2026_treatment_flow",
+              "lilly_wac_2025",
+              "roche_oncology_dec2026"
+            ]
+          }
         }
       ],
       "milestones": [
@@ -768,7 +864,12 @@
         ],
         "notes": "Approximate net burn; not gross expenses. Includes one-off transaction costs and collaboration timing. Gross forecast assumes modest expected receipts and Roche cost sharing."
       },
-      "other_collaboration_receipts": {},
+      "other_collaboration_receipts": {
+        "2027": 15,
+        "2028": 15,
+        "2029": 10,
+        "2030": 5
+      },
       "equity_awards": {
         "as_of": "2026-08-31",
         "options_m": 12.919811,
@@ -788,7 +889,40 @@
         "onc_launch": 210,
         "other_launch": 90,
         "ex_us_sales": 710
-      }
+      },
+      "other_collaboration_note": "Illustrative new future cash receipts from non-Roche collaborations, not recognized revenue or contracted fees. 2026 new milestones were $7m Pfizer and $10m Sanofi; Gilead $10m research extension already earned in 2026 (not counted again); Sanofi STAT6 terminated. No assumption of unearned billion-dollar caps, separate zero receipts sensitivity.",
+      "funding_policy": {
+        "minimum_cash_buffer_m": 100,
+        "issuance_fee_fraction": 0.05,
+        "discount_to_intrinsic": 0.15,
+        "note": "Illustrative equity-financing stress; liquidity buffer not company target. No market-price anchoring; raises occur at scenario-derived future pre-money valuation less discount. Does not predict actual financing."
+      },
+      "comparables": {
+        "jaypirca_q3_2026_global_sales_m": 228,
+        "jaypirca_9m_2026_global_sales_m": 585,
+        "source_ids": [
+          "lilly_q3_2026_sec",
+          "roche_oncology_dec2026",
+          "nurix_ash_nasdaq_dec2026"
+        ],
+        "note": "Jaypirca sales include all approved indications and geographies; annualized Q3 $912m is illustrative. Roche disclosed >3bn conditional CLL sales potential; Nurix webcast secondary reporting expresses this as US$3bn. No date or guaranteed sales; not a risk-weighted forecast.",
+        "roche_cll_conditional_peak_sales_potential_m": 3000
+      },
+      "residual_protection": {
+        "NRIX_BEXOBRUTIDEG_US_CLL_POST_CBTKI": 2039,
+        "NRIX_BEXOBRUTIDEG_US_CLL_TRIPLE_EXPOSED": 2039
+      },
+      "residual_protection_source_ids": [
+        "nrix_10k_2025"
+      ]
     }
+  },
+  "forecast_end_year": 2036,
+  "residual_policy": {
+    "max_years": 7,
+    "post_erosion_years": 3,
+    "minimum_annual_decline": 0.25,
+    "unverified_protection_years": 2,
+    "note": "No growth after 2036; only terminal-year operating cash flows, patent-informed end date and conservative finite decline. No residual for unapproved early-stage options or one-time milestones; no perpetual multiple."
   }
 }

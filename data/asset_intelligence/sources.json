@@ -495,6 +495,33 @@
       "url": "https://www.biospace.com/fda/gsk-ionis-win-fda-nod-for-hepatitis-b-functional-cure-that-controls-virus-after-treatment",
       "type": "news",
       "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "lilly_q3_2026_sec",
+      "publisher": "SEC EDGAR / Lilly",
+      "title": "Q3 2026 earnings, Jaypirca product sales",
+      "published_date": "2026-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm",
+      "type": "company_filing",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "roche_oncology_dec2026",
+      "publisher": "Roche",
+      "title": "Oncology investor event: CLL peak sales opportunity >3bn",
+      "published_date": "2026-12-14",
+      "url": "https://assets.roche.com/f/176343/x/237494f8ad/roche-s-oncology-investor-event-14-dec-2026.pdf",
+      "type": "company_presentation",
+      "accessed_date": "2026-12-24"
+    },
+    {
+      "source_id": "nurix_ash_nasdaq_dec2026",
+      "publisher": "Nasdaq / webcast coverage",
+      "title": "Nurix ASH update, potential 2028 NDA submission",
+      "published_date": "2026-12",
+      "url": "https://www.nasdaq.com/articles/nurix-therapeutics-reports-83-cll-response-rate-eyes-2028-approval-filing",
+      "type": "news",
+      "accessed_date": "2026-12-24"
     }
   ]
 }

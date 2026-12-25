@@ -126,7 +126,7 @@
         },
         "NRIX_BEXOBRUTIDEG_US_CLL_TRIPLE_EXPOSED": {
           "type": "incidence",
-          "launch_year": 2028,
+          "launch_year": 2029,
           "prevalence_backlog_fraction": 0,
           "backlog_release_months": 24,
           "opening_active": 0,
@@ -154,9 +154,10 @@
             "beone_ash_2026",
             "nrix_10k_2025",
             "cll_real_world_2024",
-            "nrix_jpm_2026_treatment_flow"
+            "nrix_jpm_2026_treatment_flow",
+            "nurix_ash_nasdaq_dec2026"
           ],
-          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity.",
+          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity. December ASH webcast discussed potential 2028 NDA; model 2029 launch, not approval guidance.",
           "flow_reference": "treated_line",
           "second_line_eligible_fraction": 0,
           "third_plus_line_eligible_fraction": 0.075
@@ -271,7 +272,7 @@
         },
         "NRIX_BEXOBRUTIDEG_US_CLL_TRIPLE_EXPOSED": {
           "type": "incidence",
-          "launch_year": 2028,
+          "launch_year": 2029,
           "prevalence_backlog_fraction": 0,
           "backlog_release_months": 24,
           "opening_active": 0,
@@ -299,9 +300,10 @@
             "beone_ash_2026",
             "nrix_10k_2025",
             "cll_real_world_2024",
-            "nrix_jpm_2026_treatment_flow"
+            "nrix_jpm_2026_treatment_flow",
+            "nurix_ash_nasdaq_dec2026"
           ],
-          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity.",
+          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity. December ASH webcast discussed potential 2028 NDA; model 2029 launch, not approval guidance.",
           "flow_reference": "treated_line",
           "second_line_eligible_fraction": 0,
           "third_plus_line_eligible_fraction": 0.075
@@ -416,7 +418,7 @@
         },
         "NRIX_BEXOBRUTIDEG_US_CLL_TRIPLE_EXPOSED": {
           "type": "incidence",
-          "launch_year": 2028,
+          "launch_year": 2029,
           "prevalence_backlog_fraction": 0,
           "backlog_release_months": 24,
           "opening_active": 0,
@@ -444,9 +446,10 @@
             "beone_ash_2026",
             "nrix_10k_2025",
             "cll_real_world_2024",
-            "nrix_jpm_2026_treatment_flow"
+            "nrix_jpm_2026_treatment_flow",
+            "nurix_ash_nasdaq_dec2026"
           ],
-          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity.",
+          "assumption_note": "Treatment line denominator sponsor estimate (2026 deck, 2023 underlying data), exposure eligibility fractions illustrative and not measured. Mutually exclusive assumed line fractions, no launch backlog. Hold non-uptake inputs at base and vary uptake alone in central cases; separate clinical and timing sensitivity. December ASH webcast discussed potential 2028 NDA; model 2029 launch, not approval guidance.",
           "flow_reference": "treated_line",
           "second_line_eligible_fraction": 0,
           "third_plus_line_eligible_fraction": 0.075

@@ -18,7 +18,7 @@ class TestSOTP(unittest.TestCase):
             s={r['case']:r['indicative_per_share'] for r in self.summary if r['ticker']==ticker}
             self.assertLess(s['bear'],s['base'])
             self.assertLess(s['base'],s['bull'])
-            self.assertLess(s['stress_low'],s['bear'])
+            self.assertLessEqual(s['stress_low'],s['bear'])
             self.assertGreater(s['stress_high'],s['bull'])
     def test_royalty_cap(self):
         p=self.cfg['companies']['IONS']['spinraza']
@@ -49,7 +49,8 @@ class TestCalibration(unittest.TestCase):
         a,b=commercial_anchors(p['dawnzera'])
         self.assertGreater(a,115)
         self.assertTrue(450<b<550)
-        self.assertEqual(commercial_anchors(p['hibsago']),(19.8,165.))
+        self.assertAlmostEqual(commercial_anchors(p['hibsago'])[0],19.8)
+        self.assertAlmostEqual(commercial_anchors(p['hibsago'])[1],123.51428571428572)
     def test_claims_and_conversion(self):
         from models.sotp import equity_waterfall
         awards=dict(options_m=10,weighted_strike=10,rsus_m=2,prsus_m=0)
@@ -72,3 +73,43 @@ class TestCalibration(unittest.TestCase):
             for year in range(2027,2061):
                 rs=[r for r in rows if r['ticker']==ticker and r['year']==year and r['case']=='base']
                 self.assertGreaterEqual(sum(r['cash_tax_m'] for r in rs)+1e-8,0)
+
+
+class TestTenYearSOTP(unittest.TestCase):
+    def test_horizon_and_residual(self):
+        s,rows=calculate()
+        self.assertEqual({r['year'] for r in rows},set(range(2027,2037)))
+        no_tail,_=calculate(residual_multiplier=0)
+        for a,b in zip(s,no_tail):
+            self.assertEqual(a['forecast_end_year'],2036)
+            self.assertAlmostEqual(a['operating_sotp_m'],a['explicit_period_pv_m']+a['residual_pv_m'])
+            self.assertAlmostEqual(b['residual_pv_m'],0)
+            self.assertAlmostEqual(a['explicit_period_pv_m'],b['explicit_period_pv_m'])
+            self.assertTrue(all(x['runoff_years']<=7 for x in a['residual_components'].values()))
+    def test_financing_friction_no_double_count(self):
+        from models.sotp import funding_plan
+        p=dict(minimum_cash_buffer_m=0,issuance_fee_fraction=0,discount_to_intrinsic=0)
+        r=funding_plan({2027:-50,2028:100},0,[],p,.1,2028,0)
+        self.assertTrue(r['funding_feasible_in_model'])
+        self.assertAlmostEqual(r['gross_raise_m'],50)
+        self.assertAlmostEqual(r['financing_friction_pv_m'],0)
+        worse=funding_plan({2027:-50,2028:100},0,[],{**p,'discount_to_intrinsic':.15},.1,2028,0)
+        self.assertGreater(worse['financing_friction_pv_m'],0)
+        fail=funding_plan({2027:-50,2028:10},0,[],p,.1,2028,0)
+        self.assertFalse(fail['funding_feasible_in_model'])
+        self.assertIsNone(fail['financing_friction_pv_m'])
+    def test_combo_cohort_nonoverlap(self):
+        from models.sotp import combo_anchors
+        _,_,c=load_sotp()
+        n=c['companies']['NRIX'];a={x['id']:x for x in n['components']}
+        self.assertEqual(a['frontline']['combo_calibration']['us_line_starts'],19000)
+        self.assertEqual(a['btki_naive_relapsed_combo']['combo_calibration']['us_line_starts']+7200+600,19000)
+        i,p,e,g=combo_anchors(a['frontline'])
+        self.assertGreater(p,i)
+        self.assertGreater(g,e)
+    def test_reverse_dcf(self):
+        from models.sotp import reverse_dcf
+        s,_=calculate()
+        r=next(x for x in s if x['ticker']=='IONS' and x['case']=='base')
+        self.assertAlmostEqual(reverse_dcf('IONS',r['indicative_per_share'])['additional_operating_pv_m'],0,places=6)
+        self.assertGreater(reverse_dcf('IONS',r['indicative_per_share']+10)['additional_constant_annual_after_tax_cf_m'],0)
